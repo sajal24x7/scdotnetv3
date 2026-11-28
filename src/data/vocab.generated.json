@@ -1440,6 +1440,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/injunction-2026-11-27",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-11-27"
+		},
+		"parse": {
+			"word": "parse",
+			"pos": "other",
+			"gloss": " verb To parse or parse through something is to study it by looking closely at its parts, or in other words to analyze it critically. In grammar and linguistics, parse means \"to divide (a sentence) into grammatical parts and identify the parts and their relations to each other.\"",
+			"pronunciation": "PARSS",
+			"example": "The lawyer meticulously parsed the wording of the final contract to be sure that her client would get all that he was asking for.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/parse-2026-11-28",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-11-28"
 		}
 	}
 }
