@@ -1,13 +1,25 @@
 ---
-title: "What Comes After Part III"
-slug: "what-happens-after-part-iii"
-created: 2026-11-28T14:36:00+02:00
-updated: 2026-11-28T15:46:02+02:00
+title: What Comes After Part III
+slug: what-happens-after-part-iii
+created: 2026-11-28T12:36:00.000Z
+updated: 2026-11-28T13:46:02.000Z
 category: nordletter
-tags: ["winter", "finland", "reading", "books", "gta", "recommending", "lizard-brain", "imposter-syndrome"]
+tags:
+  - winter
+  - finland
+  - reading
+  - books
+  - gta
+  - recommending
+  - lizard-brain
+  - imposter-syndrome
 description: A quiet birthday spent at home and why recommending things is hard
 edition: 133
-image: "https://storage.sajalchoudhary.net/images/2026/11/nl133-04.jpeg"
+image: 'https://storage.sajalchoudhary.net/images/2026/11/nl133-04.jpeg'
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117695251467035397'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3fa5v35ug2e'
+  - 'https://www.threads.com/@sajal24x7/post/DgSy4soG1vr'
 ---
 Hello from my home in Helsinki! This is NordLetter #133, a weekly newsletter on living and walking in Finland.
 
