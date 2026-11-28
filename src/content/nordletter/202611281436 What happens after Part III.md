@@ -1,5 +1,5 @@
 ---
-title: "What Happens After Part III"
+title: "What Comes After Part III"
 slug: "what-happens-after-part-iii"
 created: 2026-11-28T14:36:00+02:00
 updated: 2026-11-28T15:46:02+02:00
