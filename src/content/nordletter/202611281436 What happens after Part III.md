@@ -6,7 +6,7 @@ updated: 2026-11-28T15:46:02+02:00
 category: nordletter
 tags: ["winter", "finland", "reading", "books", "gta", "recommending", "lizard-brain", "imposter-syndrome"]
 description: A quiet birthday spent at home and why recommending things is hard
-edition: "133"
+edition: 133
 image: "https://storage.sajalchoudhary.net/images/2026/11/nl133-04.jpeg"
 ---
 Hello from my home in Helsinki! This is NordLetter #133, a weekly newsletter on living and walking in Finland.
