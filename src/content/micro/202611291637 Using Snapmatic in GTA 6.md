@@ -1,10 +1,10 @@
 ---
-aliases:
-tags:
-  - gta
-  - social-media
-category: micro
+title: "Using Snapmatic in GTA 6"
+slug: "using-snapmatic-in-gta-6"
+created: 2026-11-29T16:37:00+02:00
 updated: 2026-11-29T16:39:01+02:00
+category: micro
+tags: ["gta", "social-media"]
 ---
 [GTA VI’s Instagram clone is a time waster that’s worth your time by Kallie Plagge](https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests)
 
