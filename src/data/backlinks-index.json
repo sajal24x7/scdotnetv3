@@ -1255,6 +1255,7 @@
       "filmshelf/202611092005 Ramayana.md",
       "filmshelf/202611101437 Mortal Kombat 2.md",
       "filmshelf/202611211259 The Vvan.md",
+      "filmshelf/202611290818 Drishyam The Conclusion.md",
       "gameshelf/202605290954 Ghost of Yotei.md",
       "gameshelf/202608202205 Spiderman 2.md",
       "gameshelf/202608202207 FC26.md",
@@ -1731,6 +1732,7 @@
       "micro/202611192134 New Manchester United Coach and Hopes.md",
       "micro/202611211516.md",
       "micro/202611252002 On creativity and consistency.md",
+      "micro/202611281947.md",
       "nordletter/202401272012 NL1 - Celebrating Sakraat in Finland.md",
       "nordletter/202402031835 NL2 - I miss walking.md",
       "nordletter/202402142200 NL3 - Year One.md",
@@ -1862,6 +1864,7 @@
       "nordletter/202611071116 NL130 - A Spot of Sunshine.md",
       "nordletter/202611141416 NL131 - Post Diwali Blues.md",
       "nordletter/202611211313 NL132 - GTA Week.md",
+      "nordletter/202611281436 What happens after Part III.md",
       "now/202508312122 Building scdotnetv3 on Astro.md",
       "now/202508312123 Yoga.md",
       "now/202508312124 Raise Savya.md",
@@ -2623,6 +2626,7 @@
       "til/202611232142 How to get API resource details in Kubernetes.md",
       "til/202611251546 Service Accounts in Kubernetes.md",
       "til/202611251553 How to create a service account in Kubernetes.md",
+      "til/202611281603 Configure a security context for a pod or container.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -9688,6 +9692,14 @@
   ],
   "gameshelf/gta-vi": [
     {
+      "slug": "/nordletter/what-happens-after-part-iii/",
+      "title": "What Comes After Part III",
+      "description": "A quiet birthday spent at home and why recommending things is hard",
+      "category": "nordletter",
+      "created": "2026-11-28T12:36:00.000Z",
+      "snippet": "We had not planned on having anyone home for my birthday. Like the protagonist, Jason, in Chapter 1 of GTA VI, I like to spend my time in peace and quiet, not out partying. My ideal vacation would be sitting on a lazy chair at a beach reading a book."
+    },
+    {
       "slug": "/nordletter/nl132-gta-week/",
       "title": "GTA Week",
       "description": "Playing GTA, thinking about routines and the smallest unit of work",
@@ -10068,6 +10080,14 @@
   ],
   "evergreen/how-to-decide-what-to-watch-or-read": [
     {
+      "slug": "/nordletter/what-happens-after-part-iii/",
+      "title": "What Comes After Part III",
+      "description": "A quiet birthday spent at home and why recommending things is hard",
+      "category": "nordletter",
+      "created": "2026-11-28T12:36:00.000Z",
+      "snippet": "I finished reading Finland - Culture Smart this week. It was not in my queue. I was in between books and this just showed up in the library."
+    },
+    {
       "slug": "/nordletter/nl88/",
       "title": "Indiabound",
       "description": "",
@@ -10341,6 +10361,26 @@
       "category": "nordletter",
       "created": "2026-06-07T17:38:19.000Z",
       "snippet": "I had no idea then where would I go. Last year, we were in Manhattan. I wrote about it across four different posts. This year there are no such concrete plans. Prerna had mentioned Prague at some point, I had mentioned Barcelona, a friend lives there. We could just go visit her."
+    }
+  ],
+  "nordletter/nl132-gta-week": [
+    {
+      "slug": "/nordletter/what-happens-after-part-iii/",
+      "title": "What Comes After Part III",
+      "description": "A quiet birthday spent at home and why recommending things is hard",
+      "category": "nordletter",
+      "created": "2026-11-28T12:36:00.000Z",
+      "snippet": "I said, \"Did you not read my last NordLetter? I have been playing GTA since it came out. What I'm getting is the Apple Watch Series 12. Prerna is gifting me one.\""
+    }
+  ],
+  "bookshelf/finland-culture-smart": [
+    {
+      "slug": "/nordletter/what-happens-after-part-iii/",
+      "title": "What Comes After Part III",
+      "description": "A quiet birthday spent at home and why recommending things is hard",
+      "category": "nordletter",
+      "created": "2026-11-28T12:36:00.000Z",
+      "snippet": "I finished reading Finland - Culture Smart this week. It was not in my queue. I was in between books and this just showed up in the library."
     }
   ],
   "evergreen/the-same-story-can-mean-different-things-to-different-people": [
