@@ -1450,6 +1450,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/parse-2026-11-28",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-11-28"
+		},
+		"extraneous": {
+			"word": "extraneous",
+			"pos": "other",
+			"gloss": " adjective Something described as extraneous does not form a necessary part of something else, and may also therefore be considered irrelevant or unimportant (as in “extraneous details”).",
+			"pronunciation": "ek-STRAY-nee-us",
+			"example": "The woman who reported the robbery kept bringing up extraneous facts, such as what she’d had for lunch.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/extraneous-2026-11-29",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-11-29"
 		}
 	}
 }
