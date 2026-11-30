@@ -1,10 +1,10 @@
 ---
-aliases:
-tags:
-  - news
-  - ai
-category: micro
+title: "Apple Announces News Publisher Deals to Improve Siri AI Answers"
+slug: "apple-announces-news-publisher-deals-to-improve-siri-ai-answers"
+created: 2026-11-30T18:33:00+02:00
 updated: 2026-11-30T18:34:10+02:00
+category: micro
+tags: ["news", "ai"]
 ---
 [Apple Announces News Publisher Deals to Improve Siri AI Answers by Hartley Charlton](https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/)
 
