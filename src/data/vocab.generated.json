@@ -1460,6 +1460,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/extraneous-2026-11-29",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-11-29"
+		},
+		"googol": {
+			"word": "googol",
+			"pos": "other",
+			"gloss": " noun Googol refers to the figure 1 followed by 100 zeros equal to 10 100.",
+			"pronunciation": "GOO-gul",
+			"example": "In January 1997, astronomers Fred Adams and Gregory Laughlin predicted that the universe would end in a number of years equal to approximately one googol.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/googol-2026-11-30",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-11-30"
 		}
 	}
 }
