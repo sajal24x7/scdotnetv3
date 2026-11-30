@@ -11,6 +11,7 @@ started: 2026-11-25T06:41:00
 genre: short-stories
 format: audiobook
 status: started
+cover: unaccustomed-earth.webp
 ---
 ## Review
 ## Notes
