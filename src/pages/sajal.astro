@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import SectionLanding from '../layouts/SectionLanding.astro';
 import LifeTimeline from '../components/LifeTimeline.astro';
 import { Image } from 'astro:assets';
-import ProfileImage from '../images/profile/profile.jpeg';
+import ProfileImage from '../images/profile/profile.png';
 import lifeRaw from '../data/life.md?raw';
 import { parseLifeDoc, buildLifeCalendar } from '../utils/life';
 import { parseMarkdown } from '../utils/markdown';
@@ -48,7 +48,7 @@ const introHtml = parseMarkdown(intro);
                     widths={[400, 800, 1200]}
                     sizes="(max-width: 48rem) 100vw, 450px"
                     loading="eager"
-                    class="w-full h-auto rounded-lg shadow-lg"
+                    class="w-full h-auto"
                 />
             </figure>
         </section>
