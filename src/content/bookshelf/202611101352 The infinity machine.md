@@ -1,19 +1,22 @@
 ---
-title: "The Infinity Machine"
-slug: "the-infinity-machine"
-created: 2026-11-10T13:52:00+02:00
-updated: 2026-11-30T20:53:57+02:00
+title: The Infinity Machine
+slug: the-infinity-machine
+created: 2026-11-10T11:52:00.000Z
+updated: 2026-11-30T18:53:57.000Z
 category: bookshelf
-tags: ["google", "deepmind"]
+tags:
+  - google
+  - deepmind
 author:
   - Sebastian Mallaby
-started: 2026-11-10T13:52:00
-finished: 2026-11-30T16:55:00
+started: 2026-11-10T13:52:00.000Z
+finished: 2026-11-30T16:55:00.000Z
 genre: biography
 format: hardcover
 rating: love
 status: finished
 cover: the-infinity-machine.webp
+year: 2026
 ---
 ## Review
 
