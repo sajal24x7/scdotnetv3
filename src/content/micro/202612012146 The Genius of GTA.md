@@ -1,11 +1,10 @@
 ---
-aliases:
-tags:
-  - gta
-  - gaming
-  - hugh-howey
-category: micro
+title: "The Genius of GTA"
+slug: "the-genius-of-gta"
+created: 2026-12-01T21:46:00+02:00
 updated: 2026-12-01T21:48:40+02:00
+category: micro
+tags: ["gta", "gaming", "hugh-howey"]
 ---
 [The Genius of Grand Theft Auto - Hugh Howey by Hugh Howey](https://hughhowey.com/the-genius-of-grand-theft-auto/)
 
