@@ -1,10 +1,10 @@
 ---
-aliases:
-tags:
-  - llms
-  - work
-category: micro
+title: "How to Use LLMs Well"
+slug: "how-to-use-llms-well"
+created: 2026-12-01T23:01:00+02:00
 updated: 2026-12-01T23:04:58+02:00
+category: micro
+tags: ["llms", "work"]
 ---
 [You have to be disagreeable to use AI well by ](https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/)
 
