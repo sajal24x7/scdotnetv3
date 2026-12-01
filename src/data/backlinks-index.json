@@ -2631,6 +2631,8 @@
       "til/202611251546 Service Accounts in Kubernetes.md",
       "til/202611251553 How to create a service account in Kubernetes.md",
       "til/202611281603 Configure a security context for a pod or container.md",
+      "til/202612012010 Custom Resources in Kubernetes.md",
+      "til/202612012019 How to create custom resources in Kubernetes.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -7051,6 +7053,16 @@
       "category": "til",
       "created": "2026-11-25T13:53:00.000Z",
       "snippet": "To create a service account:"
+    }
+  ],
+  "til/custom-resources-in-kubernetes": [
+    {
+      "slug": "/til/how-to-create-custom-resources-in-kubernetes/",
+      "title": "How to Create Custom Resources in Kubernetes",
+      "description": "Extend Kubernetes API with CRDs",
+      "category": "til",
+      "created": "2026-12-01T18:19:00.000Z",
+      "snippet": "To create custom resources:"
     }
   ],
   "til/how-to-create-a-configmap-in-kubernetes": [
