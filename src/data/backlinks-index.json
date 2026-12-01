@@ -1256,6 +1256,7 @@
       "filmshelf/202611101437 Mortal Kombat 2.md",
       "filmshelf/202611211259 The Vvan.md",
       "filmshelf/202611290818 Drishyam The Conclusion.md",
+      "filmshelf/202611301455 Way of the warrior kid.md",
       "gameshelf/202605290954 Ghost of Yotei.md",
       "gameshelf/202608202205 Spiderman 2.md",
       "gameshelf/202608202207 FC26.md",
@@ -1734,6 +1735,8 @@
       "micro/202611252002 On creativity and consistency.md",
       "micro/202611281947.md",
       "micro/202611291637 Using Snapmatic in GTA 6.md",
+      "micro/202611301833 Apple Announces News Publisher Deals to Improve Siri AI Answers.md",
+      "micro/202611302122 GTA 6 gets a massive update.md",
       "nordletter/202401272012 NL1 - Celebrating Sakraat in Finland.md",
       "nordletter/202402031835 NL2 - I miss walking.md",
       "nordletter/202402142200 NL3 - Year One.md",
@@ -8121,6 +8124,14 @@
   ],
   "bookshelf/empire-of-ai": [
     {
+      "slug": "/bookshelf/the-infinity-machine/",
+      "title": "The Infinity Machine",
+      "description": "",
+      "category": "bookshelf",
+      "created": "2026-11-10T11:52:00.000Z",
+      "snippet": "I have now read about Sam Altman/OpenAI in Empire of AI and Jensen Huang/Nvidia in The Thinking Machine. The Infinity Machine nicely rounds up the people driving the current AI revolution."
+    },
+    {
       "slug": "/blog/books-ive-read-this-year/",
       "title": "Books I Have Read This Year",
       "description": "",
@@ -10542,6 +10553,24 @@
       "snippet": "Mr Housel does not advise you to buy stocks or invest in real estate or anything. Like the psychology of money, this is a book about principles."
     }
   ],
+  "bookshelf/the-thinking-machine": [
+    {
+      "slug": "/bookshelf/the-infinity-machine/",
+      "title": "The Infinity Machine",
+      "description": "",
+      "category": "bookshelf",
+      "created": "2026-11-10T11:52:00.000Z",
+      "snippet": "I have now read about Sam Altman/OpenAI in Empire of AI and Jensen Huang/Nvidia in The Thinking Machine. The Infinity Machine nicely rounds up the people driving the current AI revolution."
+    },
+    {
+      "slug": "/bookshelf/the-sixth-extinction/",
+      "title": "The Sixth Extinction",
+      "description": "",
+      "category": "bookshelf",
+      "created": "2026-06-23T06:56:58.000Z",
+      "snippet": "The Sixth Extinction had been on my reading list for a long time. After finishing The Thinking Machine, I was looking for the next book to read and found it in the science section of e-kirjasto (the e-library). I picked it up immediately."
+    }
+  ],
   "micro/anthropic-to-pay-15-billion-to-authors-in-landmark-ai-settlement": [
     {
       "slug": "/bookshelf/the-reverse-centaurs-guide-to-life-after-ai/",
@@ -10550,16 +10579,6 @@
       "category": "bookshelf",
       "created": "2026-09-14T07:03:00.000Z",
       "snippet": "… LLMs are built in three steps - scraping large amounts of data (how you collect the data, may be criminal in certain cases like Anthropic to pay $1.5 billion to authors in landmark AI settlement), but otherwise it comes under fair use. The next step is converting that data into tokens etc. and publishing that as software. The final step is whatever the AI models create - which is all public domain, so does not have any copyright whatsoever."
-    }
-  ],
-  "bookshelf/the-thinking-machine": [
-    {
-      "slug": "/bookshelf/the-sixth-extinction/",
-      "title": "The Sixth Extinction",
-      "description": "",
-      "category": "bookshelf",
-      "created": "2026-06-23T06:56:58.000Z",
-      "snippet": "The Sixth Extinction had been on my reading list for a long time. After finishing The Thinking Machine, I was looking for the next book to read and found it in the science section of e-kirjasto (the e-library). I picked it up immediately."
     }
   ],
   "evergreen/extinction-was-discovered": [
