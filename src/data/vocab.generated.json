@@ -1470,6 +1470,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/googol-2026-11-30",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-11-30"
+		},
+		"irrupt": {
+			"word": "irrupt",
+			"pos": "other",
+			"gloss": " verb To irrupt is to rush in forcibly or violently. Irrupt can also be used as a synonym of erupt, and when used of a natural population (as of birds or insects), “to undergo a sudden upsurge in numbers especially when natural ecological balances and checks are disturbed.”",
+			"pronunciation": "ih-RUPT",
+			"example": "The air resounds with a loud boom whenever the sea irrupts into the cavern at high tide. // The stadium irrupted in applause for the singer’s outstanding rendition of the national anthem. // Local birders spent the morning watching a pair of snowy owls that recently irrupted into the region from Canada.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/irrupt-2026-12-02",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-02"
 		}
 	}
 }
