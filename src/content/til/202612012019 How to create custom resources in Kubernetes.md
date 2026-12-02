@@ -1,11 +1,16 @@
 ---
-title: "How to Create Custom Resources in Kubernetes"
-slug: "how-to-create-custom-resources-in-kubernetes"
-created: 2026-12-01T20:19:00+02:00
-updated: 2026-12-01T20:26:02+02:00
+title: How to Create Custom Resources in Kubernetes
+slug: how-to-create-custom-resources-in-kubernetes
+created: 2026-12-01T18:19:00.000Z
+updated: 2026-12-01T18:26:02.000Z
 category: til
-tags: ["k8s"]
+tags:
+  - k8s
 description: Extend Kubernetes API with CRDs
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117717331054899929'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3ozwisdf32d'
+  - 'https://www.threads.com/@sajal24x7/post/Dgc1fAbFnVg'
 ---
 To create [custom resources](/til/custom-resources-in-kubernetes):
 

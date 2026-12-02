@@ -1,10 +1,16 @@
 ---
-title: "How to Use LLMs Well"
-slug: "how-to-use-llms-well"
-created: 2026-12-01T23:01:00+02:00
-updated: 2026-12-01T23:04:58+02:00
+title: How to Use LLMs Well
+slug: how-to-use-llms-well
+created: 2026-12-01T21:01:00.000Z
+updated: 2026-12-01T21:04:58.000Z
 category: micro
-tags: ["llms", "work"]
+tags:
+  - llms
+  - work
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117717329661925476'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3ozvuldcj2e'
+  - 'https://www.threads.com/@sajal24x7/post/Dgc1caIFiHO'
 ---
 [You have to be disagreeable to use AI well by ](https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/)
 

@@ -1,11 +1,16 @@
 ---
-title: "Custom Resources in Kubernetes"
-slug: "custom-resources-in-kubernetes"
-created: 2026-12-01T20:10:00+02:00
-updated: 2026-12-01T20:26:28+02:00
+title: Custom Resources in Kubernetes
+slug: custom-resources-in-kubernetes
+created: 2026-12-01T18:10:00.000Z
+updated: 2026-12-01T18:26:28.000Z
 category: til
-tags: ["k8s"]
+tags:
+  - k8s
 description: Custom resources in Kubernetes
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117717330423951248'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3ozwa6hag2j'
+  - 'https://www.threads.com/@sajal24x7/post/Dgc1d5qFqSJ'
 ---
 Custom Resources are instances of resource types added to Kubernetes through API extensions.
 

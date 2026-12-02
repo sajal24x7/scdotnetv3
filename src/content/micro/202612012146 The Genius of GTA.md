@@ -1,10 +1,16 @@
 ---
-title: "The Genius of GTA"
-slug: "the-genius-of-gta"
-created: 2026-12-01T21:46:00+02:00
-updated: 2026-12-01T21:48:40+02:00
+title: The Genius of GTA
+slug: the-genius-of-gta
+created: 2026-12-01T19:46:00.000Z
+updated: 2026-12-01T19:48:40.000Z
 category: micro
-tags: ["gta", "gaming", "hugh-howey"]
+tags:
+  - gta
+  - gaming
+  - hugh-howey
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117717329154410521'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3ozvnhs2r2o'
 ---
 [The Genius of Grand Theft Auto - Hugh Howey by Hugh Howey](https://hughhowey.com/the-genius-of-grand-theft-auto/)
 
