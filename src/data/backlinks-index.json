@@ -2637,7 +2637,6 @@
       "til/202612012010 Custom Resources in Kubernetes.md",
       "til/202612012019 How to create custom resources in Kubernetes.md",
       "til/202612021802 Controllers in Kubernetes.md",
-      "til/202612032056 How storage works in docker.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -6923,16 +6922,6 @@
       "category": "til",
       "created": "2025-03-06T13:04:00.000Z",
       "snippet": "Related to VMware Logs"
-    }
-  ],
-  "til/how-to-build-container-images": [
-    {
-      "slug": "/til/how-storage-works-in-docker/",
-      "title": "How Storage Works in Docker",
-      "description": "Mounting persistent storage in docker",
-      "category": "til",
-      "created": "2026-12-03T18:56:00.000Z",
-      "snippet": "All files created inside a container are stored on a writable container layer that sits on top os an immutable image layer."
     }
   ],
   "til/entra-id-editions": [
