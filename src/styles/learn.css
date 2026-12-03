@@ -543,14 +543,14 @@
 }
 
 .lq-button--primary {
-	background: rgb(var(--color-accent));
-	border-color: rgb(var(--color-accent));
-	color: #fff;
+	background: rgb(var(--color-accent-strong));
+	border-color: rgb(var(--color-accent-strong));
+	color: rgb(var(--color-on-accent));
 }
 
 .lq-button--primary:hover {
-	background: rgb(var(--color-accent-hover));
-	border-color: rgb(var(--color-accent-hover));
+	background: rgb(var(--color-accent-strong-hover));
+	border-color: rgb(var(--color-accent-strong-hover));
 }
 
 .lq-button--big {

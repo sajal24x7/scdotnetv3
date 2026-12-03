@@ -39,27 +39,58 @@
 @layer base {
   /* Root theme tokens */
   :root {
+    /* ── Hero colour ─────────────────────────────────────────────────────
+       The site's signature colour, defined once per theme. Edit only this
+       block to re-theme: every accent, link highlight, tag chip and button
+       below derives from it. Values are bare "R, G, B" triplets so rules
+       can write rgb(var(--x)) or rgba(var(--x), 0.5).
+         hero          main colour (text, borders, chips)
+         hover         hover state of the main colour
+         strong        version used *behind* text (buttons)
+         strong-hover  hover state of strong
+         on            text colour placed on top of strong
+         highlight     opacity of the link underline highlight (rest / hover) */
+    --hero-light: 139, 92, 246;              /* violet-500 */
+    --hero-light-hover: 124, 58, 237;        /* violet-600 */
+    --hero-light-strong: 124, 58, 237;       /* >= 4.5:1 against white */
+    --hero-light-strong-hover: 109, 40, 217;
+    --hero-light-on: 255, 255, 255;
+    --hero-light-highlight: 0.35;
+    --hero-light-highlight-hover: 0.6;
+
+    --hero-dark: 236, 255, 0;                /* neon yellow */
+    --hero-dark-hover: 244, 255, 128;
+    --hero-dark-strong: 236, 255, 0;
+    --hero-dark-strong-hover: 244, 255, 128;
+    --hero-dark-on: 35, 30, 28;              /* dark text on the bright yellow */
+    /* Lower than light mode: a bright highlight behind light text loses contrast. */
+    --hero-dark-highlight: 0.22;
+    --hero-dark-highlight-hover: 0.38;
+    /* ──────────────────────────────────────────────────────────────────── */
+
     --color-bg: 255, 252, 245;
     --color-bg-secondary: 250, 245, 235;
     --color-text-primary: 33, 33, 33;
     --color-text-secondary: 117, 117, 117;
-    --color-accent: 139, 92, 246;
-    --color-accent-hover: 124, 58, 237;
-    /* violet-600/700: >= 4.5:1 against --color-on-accent (white) */
-    --color-accent-strong: 124, 58, 237;
-    --color-accent-strong-hover: 109, 40, 217;
-    --color-on-accent: 255, 255, 255;
+    --color-accent: var(--hero-light);
+    --color-accent-hover: var(--hero-light-hover);
+    --color-accent-strong: var(--hero-light-strong);
+    --color-accent-strong-hover: var(--hero-light-strong-hover);
+    --color-on-accent: var(--hero-light-on);
+    --link-highlight-alpha: var(--hero-light-highlight);
+    --link-highlight-hover-alpha: var(--hero-light-highlight-hover);
     --color-border: 235, 231, 225;
 
+    /* Derived from the accent; .dark only retargets the accent itself. */
+    --link-highlight: rgba(var(--color-accent), var(--link-highlight-alpha));
+    --link-highlight-hover: rgba(var(--color-accent), var(--link-highlight-hover-alpha));
+    --tag-color-rgb: var(--color-accent);
+    --tag-hover-rgb: var(--color-accent-hover);
+
     --link-color: #0066cc;
-    --link-highlight: rgba(139, 92, 246, 0.35);
-    --link-highlight-hover: rgba(139, 92, 246, 0.6);
     --hr-color: #666666;
 
     --layout-max-width: 87.5rem;
-
-    --tag-color-rgb: 139, 92, 246;
-    --tag-hover-rgb: 124, 58, 237;
 
     /* Neutral grays used by cards, chips, pills, and muted text. Each token
        flips under .dark, so rules that use them need no dark overrides. */
@@ -89,19 +120,16 @@
     --color-bg-secondary: 45, 38, 34;
     --color-text-primary: 255, 250, 240;
     --color-text-secondary: 209, 213, 219;
-    --color-accent: 167, 139, 250;
-    --color-accent-hover: 196, 181, 253;
-    /* The dark-mode accent is light, so text on it is dark, not white. */
-    --color-accent-strong: 167, 139, 250;
-    --color-accent-strong-hover: 196, 181, 253;
-    --color-on-accent: 35, 30, 28;
+    --color-accent: var(--hero-dark);
+    --color-accent-hover: var(--hero-dark-hover);
+    --color-accent-strong: var(--hero-dark-strong);
+    --color-accent-strong-hover: var(--hero-dark-strong-hover);
+    --color-on-accent: var(--hero-dark-on);
+    --link-highlight-alpha: var(--hero-dark-highlight);
+    --link-highlight-hover-alpha: var(--hero-dark-highlight-hover);
     --color-border: 85, 75, 70;
     --link-color: #4d9fff;
-    --link-highlight: rgba(167, 139, 250, 0.35);
-    --link-highlight-hover: rgba(167, 139, 250, 0.6);
     --hr-color: #444444;
-    --tag-color-rgb: 167, 139, 250;
-    --tag-hover-rgb: 196, 181, 253;
     --gray-text-strong: #f9fafb;
     --gray-text-body: #d1d5db;
     --gray-text-muted: #9ca3af;

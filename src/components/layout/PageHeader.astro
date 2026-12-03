@@ -99,7 +99,7 @@ const maxWidthClasses = {
               href={action.href} 
               class={`inline-flex items-center px-4 py-2 rounded-lg font-medium transition-all duration-200 ${
                 action.primary 
-                  ? 'bg-accent text-white hover:bg-accent-dark shadow-md hover:shadow-lg' 
+                  ? 'bg-accentStrong text-onAccent hover:bg-accentStrongHover shadow-md hover:shadow-lg' 
                   : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:text-gray-700'
               }`}
             >
@@ -154,7 +154,7 @@ const maxWidthClasses = {
               href={action.href} 
               class={`inline-flex items-center px-4 py-2 rounded-lg font-medium transition-all duration-200 ${
                 action.primary 
-                  ? 'bg-accent text-white hover:bg-accent-dark shadow-md hover:shadow-lg' 
+                  ? 'bg-accentStrong text-onAccent hover:bg-accentStrongHover shadow-md hover:shadow-lg' 
                   : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:text-gray-700'
               }`}
             >
@@ -222,14 +222,5 @@ const maxWidthClasses = {
   :global(.dark) p.text-normal,
   :global(.dark) p.text-large {
     color: rgb(var(--color-text-secondary));
-  }
-
-  /* Dark mode adjustments */
-  :global(.dark) .bg-accent {
-    background-color: var(--color-accent);
-  }
-
-  :global(.dark) .bg-accent-dark {
-    background-color: var(--color-accent-dark, #1a5f7a);
   }
 </style> 
