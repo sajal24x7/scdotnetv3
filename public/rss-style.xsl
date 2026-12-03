@@ -73,24 +73,24 @@
             }
             
             .post-date-link {
-              color: #a78bfa;
+              color: rgb(236, 255, 0);
             }
             
             .post-date-link:hover {
-              color: #c4b5fd;
+              color: rgb(244, 255, 128);
             }
             
             .tag {
-              color: rgb(167, 139, 250);
-              border-color: rgba(167, 139, 250, 0.8);
-              background-color: rgba(167, 139, 250, 0.16);
+              color: rgb(236, 255, 0);
+              border-color: rgba(236, 255, 0, 0.8);
+              background-color: rgba(236, 255, 0, 0.16);
             }
 
             .tag:hover {
-              color: rgb(196, 181, 253);
-              border-color: rgba(196, 181, 253, 0.92);
-              background-color: rgba(167, 139, 250, 0.26);
-              box-shadow: 0 0 0 1px rgba(196, 181, 253, 0.18);
+              color: rgb(244, 255, 128);
+              border-color: rgba(244, 255, 128, 0.92);
+              background-color: rgba(236, 255, 0, 0.26);
+              box-shadow: 0 0 0 1px rgba(244, 255, 128, 0.18);
             }
 
             .category-tag {

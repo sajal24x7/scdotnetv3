@@ -47,6 +47,7 @@
     --color-text-primary: 33, 33, 33;
     --color-text-secondary: 117, 117, 117;
     --color-accent: 139, 92, 246;
+    --color-on-accent: 255, 255, 255;
     --color-border: 235, 231, 225;
     --ok: #1a7f37;
     --err: #b42318;
@@ -57,7 +58,8 @@
     --color-bg-secondary: 45, 38, 34;
     --color-text-primary: 255, 250, 240;
     --color-text-secondary: 209, 213, 219;
-    --color-accent: 167, 139, 250;
+    --color-accent: 236, 255, 0;
+    --color-on-accent: 35, 30, 28;
     --color-border: 85, 75, 70;
     --ok: #3fb950;
     --err: #f0716a;
@@ -71,7 +73,8 @@
       --color-bg-secondary: 45, 38, 34;
       --color-text-primary: 255, 250, 240;
       --color-text-secondary: 209, 213, 219;
-      --color-accent: 167, 139, 250;
+      --color-accent: 236, 255, 0;
+      --color-on-accent: 35, 30, 28;
       --color-border: 85, 75, 70;
       --ok: #3fb950;
       --err: #f0716a;
@@ -84,7 +87,7 @@
     --muted: rgb(var(--color-text-secondary));
     --border: rgb(var(--color-border));
     --accent: rgb(var(--color-accent));
-    --accent-fg: #ffffff;
+    --accent-fg: rgb(var(--color-on-accent));
     --card: rgb(var(--color-bg-secondary));
   }
   * { box-sizing: border-box; }

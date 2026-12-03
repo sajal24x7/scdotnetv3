@@ -7,6 +7,13 @@ The site’s visual language is codified in `src/styles/global.css` and a handfu
 - CSS custom properties define typography scales (`--text-xs` through `--text-huge`), spacing clamps for the grid, and color primitives for both light and dark themes.【F:src/styles/global.css†L8-L76】
 - The `:root` palette sets background, text, accent, and border colors, while the `.dark` block overrides them when the OS prefers dark mode. The layout script in `Layout.astro` toggles the `dark` class based on media queries to avoid flashes of unstyled content.【F:src/styles/global.css†L8-L76】【F:src/layouts/Layout.astro†L58-L88】
 
+### Hero colour
+
+- The site's signature colour lives in one block at the top of `:root` in `src/styles/tokens.css`: `--hero-light-*` for light mode (violet) and `--hero-dark-*` for dark mode (neon yellow). Each theme sets a main colour, a hover shade, a `strong` shade for button backgrounds, the `on` text colour for those buttons, and the link-highlight opacity.
+- Everything else derives from it: `--color-accent*`, `--color-on-accent`, `--link-highlight*`, and `--tag-color-rgb` / `--tag-hover-rgb`. Tailwind exposes them as `text-accent`, `bg-accentStrong`, `text-onAccent`, etc.
+- Never hard-code an accent hex in a component. Use `rgb(var(--color-accent))`, or for a button, `--color-accent-strong` with `--color-on-accent` (never `#fff`, since dark-mode text on the yellow is dark). The footer is always a dark band, so it uses `--hero-dark` directly.
+- Two static files outside the Astro build repeat the values and must be kept in sync by hand: `public/write/index.html` and `public/rss-style.xsl` (dark mode only).
+
 ## Typography
 
 - Body copy uses the Inter variable font, while headings switch to Fraunces for a serif accent. Code uses the shared `--font-mono` stack. Utilities like `.text-xs`, `.text-small`, `.text-medium`, `.text-large`, `.text-xlarge`, and `.text-huge` map directly to the CSS variables for consistent sizing.【F:src/styles/global.css†L16-L100】
