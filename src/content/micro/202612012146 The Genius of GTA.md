@@ -11,6 +11,7 @@ tags:
 syndicationUrls:
   - 'https://mastodon.social/@sajal24x7/117717329154410521'
   - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3ozvnhs2r2o'
+  - 'https://www.threads.com/@sajal24x7/post/DgfpKXRGocU'
 ---
 [The Genius of Grand Theft Auto - Hugh Howey by Hugh Howey](https://hughhowey.com/the-genius-of-grand-theft-auto/)
 
