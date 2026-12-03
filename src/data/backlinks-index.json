@@ -637,6 +637,7 @@
       "bookshelf/202611200754 Finland - Culture Smart.md",
       "bookshelf/202611211531 My Autobiography.md",
       "bookshelf/202611250641 Unaccustomed Earth.md",
+      "bookshelf/202612021835 The Coding Career Handbook.md",
       "colophon/202407151553 Colophon.md",
       "colophon/202511261617 Astro years.md",
       "evergreen/202406301304 Zettelkasten.md",
@@ -1737,6 +1738,8 @@
       "micro/202611291637 Using Snapmatic in GTA 6.md",
       "micro/202611301833 Apple Announces News Publisher Deals to Improve Siri AI Answers.md",
       "micro/202611302122 GTA 6 gets a massive update.md",
+      "micro/202612012146 The Genius of GTA.md",
+      "micro/202612012301 How to use LLMs well.md",
       "nordletter/202401272012 NL1 - Celebrating Sakraat in Finland.md",
       "nordletter/202402031835 NL2 - I miss walking.md",
       "nordletter/202402142200 NL3 - Year One.md",
@@ -2633,6 +2636,7 @@
       "til/202611281603 Configure a security context for a pod or container.md",
       "til/202612012010 Custom Resources in Kubernetes.md",
       "til/202612012019 How to create custom resources in Kubernetes.md",
+      "til/202612021802 Controllers in Kubernetes.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -4943,6 +4947,14 @@
     }
   ],
   "til/kubernetes": [
+    {
+      "slug": "/til/controllers-in-kubernetes/",
+      "title": "Controllers in Kubernetes",
+      "description": "Controllers in Kubernetes",
+      "category": "til",
+      "created": "2026-12-02T16:02:00.000Z",
+      "snippet": "A controller is a loop that maintains the state of the system. In Kubernetes, a controller watch the state of your cluster, then make or request changes when needed. Each controller tries to move the cluster state to the desired state."
+    },
     {
       "slug": "/til/type-of-upgrades-for-deployments-in-kubernetes/",
       "title": "Type of Upgrades for Deployments in Kubernetes",

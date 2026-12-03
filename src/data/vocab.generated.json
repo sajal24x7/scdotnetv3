@@ -1480,6 +1480,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/irrupt-2026-12-02",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-02"
+		},
+		"maelstrom": {
+			"word": "maelstrom",
+			"pos": "other",
+			"gloss": " noun A maelstrom is a powerful often violent whirlpool that sucks in objects within a given radius. Maelstrom is also often used figuratively to refer to a situation resembling the turbulence of a maelstrom, as when there are a lot of confused activities, emotions, etc.",
+			"pronunciation": "MAIL-strum",
+			"example": "He was caught in a maelstrom of emotions after the news he received over the phone. // The ship was drawn into the maelstrom.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/maelstrom-2026-12-03",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-03"
 		}
 	}
 }
