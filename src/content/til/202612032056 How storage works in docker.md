@@ -11,6 +11,7 @@ description: Mounting persistent storage in docker
 syndicationUrls:
   - 'https://mastodon.social/@sajal24x7/117727372110008691'
   - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3timnqmzj2o'
+  - 'https://www.threads.com/@sajal24x7/post/DgimFRjI1BJ'
 ---
 All files created inside a container are stored on a writable container layer that sits on top os an immutable [image](/til/how-to-build-container-images) layer.
 
