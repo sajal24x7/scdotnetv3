@@ -654,6 +654,14 @@
     "checkedAt": "2026-11-28T17:30:46.926Z",
     "endpoint": null
   },
+  "https://sajalchoudhary.net/til/how-storage-works-in-docker/\u0000https://docs.docker.com/engine/storage/bind-mounts/": {
+    "checkedAt": "2026-12-04T09:39:08.056Z",
+    "endpoint": null
+  },
+  "https://sajalchoudhary.net/til/how-storage-works-in-docker/\u0000https://docs.docker.com/engine/storage/volumes/": {
+    "checkedAt": "2026-12-04T09:39:08.017Z",
+    "endpoint": null
+  },
   "https://sajalchoudhary.net/til/kubernetes-components/\u0000https://kubernetes.io/docs/concepts/architecture/nodes/": {
     "checkedAt": "2026-09-12T10:43:08.571Z",
     "endpoint": null

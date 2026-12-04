@@ -1,11 +1,16 @@
 ---
-title: "How Storage Works in Docker"
-slug: "how-storage-works-in-docker"
-created: 2026-12-03T20:56:00+02:00
-updated: 2026-12-03T21:16:49+02:00
+title: How Storage Works in Docker
+slug: how-storage-works-in-docker
+created: 2026-12-03T18:56:00.000Z
+updated: 2026-12-03T19:16:49.000Z
 category: til
-tags: ["docker", "storage"]
+tags:
+  - docker
+  - storage
 description: Mounting persistent storage in docker
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117727372110008691'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3timnqmzj2o'
 ---
 All files created inside a container are stored on a writable container layer that sits on top os an immutable [image](/til/how-to-build-container-images) layer.
 
