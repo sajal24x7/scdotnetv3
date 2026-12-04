@@ -1490,6 +1490,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/maelstrom-2026-12-03",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-03"
+		},
+		"erstwhile": {
+			"word": "erstwhile",
+			"pos": "other",
+			"gloss": " adjective Erstwhile is a formal adjective, always used before a noun, meaning \"previous\" or \"former.\"",
+			"pronunciation": "ERST-wile",
+			"example": "While sad to have left his erstwhile colleagues and a job he enjoyed, Ross felt energized by the fresh opportunities afforded by a new career.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-04"
 		}
 	}
 }
