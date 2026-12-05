@@ -1500,6 +1500,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-04"
+		},
+		"permeable": {
+			"word": "permeable",
+			"pos": "other",
+			"gloss": " adjective Permeable means “capable of being penetrated” and is used especially to describe things that have pores or openings that permit liquids or gases to pass through.",
+			"pronunciation": "PER-mee-uh-bul",
+			"example": "The new permeable pavement helped reduce flooding in our neighborhood.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/permeable-2026-12-05",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-05"
 		}
 	}
 }
