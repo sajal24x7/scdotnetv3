@@ -1297,6 +1297,7 @@
       "haiku/202611251912 I almost slipped.md",
       "haiku/202611262208 Full moon up above..md",
       "haiku/202611272238 Polar winter is here.md",
+      "haiku/202612042231 Land splits in two.md",
       "micro/202506231350 India is mapping urban heat vulnerability down to the building level.md",
       "micro/202506241124 Using AI right now.md",
       "micro/202507011326 Tolls are a way to pay for content in the AI era on the web.md",
@@ -1740,6 +1741,7 @@
       "micro/202611302122 GTA 6 gets a massive update.md",
       "micro/202612012146 The Genius of GTA.md",
       "micro/202612012301 How to use LLMs well.md",
+      "micro/202612050038 Qualities of a good boss.md",
       "nordletter/202401272012 NL1 - Celebrating Sakraat in Finland.md",
       "nordletter/202402031835 NL2 - I miss walking.md",
       "nordletter/202402142200 NL3 - Year One.md",
@@ -2838,7 +2840,8 @@
       "tvshelf/202610222301 The Rookie S5.md",
       "tvshelf/202610301414 The Rookie S6.md",
       "tvshelf/202611121555 The Mentalist S1.md",
-      "tvshelf/202611261716 The Mentalist S2.md"
+      "tvshelf/202611261716 The Mentalist S2.md",
+      "tvshelf/202612041755 Panchayat S5.md"
     ]
   },
   "til/windows-delete-shadow-copies": [
@@ -8603,6 +8606,16 @@
       "category": "micro",
       "created": "2026-07-22T10:22:00.000Z",
       "snippet": "I had a similar thought when I read that Apple was starting an upgrade program with Klarna. People don’t have purchasing power but they want to buy more stuff."
+    }
+  ],
+  "bookshelf/the-coding-career-handbook": [
+    {
+      "slug": "/micro/qualities-of-a-good-boss/",
+      "title": "Qualities of a Good Boss",
+      "description": "The qualities of a good boss",
+      "category": "micro",
+      "created": "2026-12-04T22:38:00.000Z",
+      "snippet": "A good list. Read about it in The Coding Career Handbook."
     }
   ],
   "micro/about-claude-remote-control": [

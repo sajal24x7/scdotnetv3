@@ -575,6 +575,21 @@
       "status": "approved"
     }
   ],
+  "haiku/land-splits-in-two": [
+    {
+      "id": "bluesky:like:3n3unvhkawp2o:did:plc:4hi2oj4spvsud6tpbdv37lec",
+      "type": "like",
+      "platform": "bluesky",
+      "author": {
+        "name": "mrwamble.bsky.social",
+        "url": "https://bsky.app/profile/mrwamble.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4hi2oj4spvsud6tpbdv37lec/bafkreicbtaismqw35qpagmm5tzthl7mkqol7pxskz2yibppd3euyrgoqoy"
+      },
+      "url": "https://bsky.app/profile/mrwamble.bsky.social",
+      "published": "2026-12-04T22:36:08.074Z",
+      "status": "approved"
+    }
+  ],
   "haiku/lights-flicker-in-the-distance": [
     {
       "id": "bluesky:like:3n2f3rcvxzt2p:did:plc:4hi2oj4spvsud6tpbdv37lec",
