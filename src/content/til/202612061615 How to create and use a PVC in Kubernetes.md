@@ -1,10 +1,16 @@
 ---
-title: "How to Create and Use a PVC in Kubernetes"
-slug: "how-to-create-and-use-a-pvc-in-kubernetes"
-created: 2026-12-06T16:15:00+02:00
-updated: 2026-12-06T16:23:57+02:00
+title: How to Create and Use a PVC in Kubernetes
+slug: how-to-create-and-use-a-pvc-in-kubernetes
+created: 2026-12-06T14:15:00.000Z
+updated: 2026-12-06T14:23:57.000Z
 category: til
-tags: ["k8s", "storage"]
+tags:
+  - k8s
+  - storage
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117741249981211052'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3zntl6ua72j'
+  - 'https://www.threads.com/@sajal24x7/post/Dgntng0iaBb'
 ---
 To create a [PVC](/til/persistent-volume-claims-in-kubernetes) to use [PV](/til/persistent-volumes)
 1. Create a manifest file

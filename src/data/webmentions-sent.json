@@ -195,6 +195,11 @@
     "checkedAt": "2026-09-09T20:55:09.155Z",
     "endpoint": null
   },
+  "https://sajalchoudhary.net/micro/mark-item-as-read-when-you-scroll-past-it/\u0000http://netnewswire.micro.blog/2026/12/06/netnewswire-beta-with-markreadwhenscrolledpast.html": {
+    "checkedAt": "2026-12-06T20:28:30.428Z",
+    "endpoint": "https://micro.blog/webmention",
+    "status": 202
+  },
   "https://sajalchoudhary.net/micro/matt-webb-updates-galactic-compass-app/\u0000https://interconnected.org/home/2026/08/21/galactic": {
     "checkedAt": "2026-08-22T15:34:11.268Z",
     "endpoint": null

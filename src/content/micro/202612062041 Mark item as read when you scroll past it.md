@@ -1,10 +1,17 @@
 ---
-title: "Mark Item as Read When You Scroll Past It"
-slug: "mark-item-as-read-when-you-scroll-past-it"
-created: 2026-12-06T20:41:00+02:00
-updated: 2026-12-06T20:41:57+02:00
+title: Mark Item as Read When You Scroll Past It
+slug: mark-item-as-read-when-you-scroll-past-it
+created: 2026-12-06T18:41:00.000Z
+updated: 2026-12-06T18:41:57.000Z
 category: micro
-tags: ["NetNewsWire", "reading", "rss"]
+tags:
+  - NetNewsWire
+  - reading
+  - rss
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117741246237459589'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3znruxbbt2y'
+  - 'https://www.threads.com/@sajal24x7/post/DgntgoQiW66'
 ---
 [NetNewsWire - NetNewsWire Beta with Mark-Read-When-Scrolled-Past](http://NetNewsWire.micro.blog/2026/12/06/netnewswire-beta-with-markreadwhenscrolledpast.html)
 
