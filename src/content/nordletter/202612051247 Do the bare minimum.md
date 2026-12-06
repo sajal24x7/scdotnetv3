@@ -1,13 +1,23 @@
 ---
-title: "Do the Bare Minimum"
-slug: "do-the-bare-minimum"
-created: 2026-12-05T12:47:00+02:00
-updated: 2026-12-06T03:38:22+02:00
+title: Do the Bare Minimum
+slug: do-the-bare-minimum
+created: 2026-12-05T10:47:00.000Z
+updated: 2026-12-06T01:38:22.000Z
 category: nordletter
-tags: ["baking", "parenting", "helsinki", "finland"]
-description: When your kid is sick and your routine falls apart, doing the bare minimum is enough
+tags:
+  - baking
+  - parenting
+  - helsinki
+  - finland
+description: >-
+  When your kid is sick and your routine falls apart, doing the bare minimum is
+  enough
 edition: 134
-image: "https://storage.sajalchoudhary.net/images/2026/12/nl134-02.jpeg"
+image: 'https://storage.sajalchoudhary.net/images/2026/12/nl134-02.jpeg'
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117736965828899164'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3xqxess622t'
+  - 'https://www.threads.com/@sajal24x7/post/Dglw7uXjMUU'
 ---
 Hello from my home in Helsinki! This is NordLetter #134, a weekly newsletter on living and walking in Finland.
 
