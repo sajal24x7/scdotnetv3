@@ -6,7 +6,7 @@ updated: 2026-12-06T03:38:22+02:00
 category: nordletter
 tags: ["baking", "parenting", "helsinki", "finland"]
 description: When your kid is sick and your routine falls apart, doing the bare minimum is enough
-edition: "134"
+edition: 134
 image: "https://storage.sajalchoudhary.net/images/2026/12/nl134-02.jpeg"
 ---
 Hello from my home in Helsinki! This is NordLetter #134, a weekly newsletter on living and walking in Finland.
