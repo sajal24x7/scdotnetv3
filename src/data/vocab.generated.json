@@ -1510,6 +1510,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/permeable-2026-12-05",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-05"
+		},
+		"aficionado": {
+			"word": "aficionado",
+			"pos": "other",
+			"gloss": " noun Aficionado refers to someone who is a knowledgeable and devoted fan, who both likes and knows a lot about a given interest or subject.",
+			"pronunciation": "uh-fish-ee-uh-NAH-doh",
+			"example": "Mickey’s brother, a jazz aficionado, was a regular at the downtown clubs and often bought new records on the day they were released.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/aficionado-2026-12-06",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-06"
 		}
 	}
 }
