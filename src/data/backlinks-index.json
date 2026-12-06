@@ -1874,6 +1874,7 @@
       "nordletter/202611141416 NL131 - Post Diwali Blues.md",
       "nordletter/202611211313 NL132 - GTA Week.md",
       "nordletter/202611281436 What happens after Part III.md",
+      "nordletter/202612051247 Do the bare minimum.md",
       "now/202508312122 Building scdotnetv3 on Astro.md",
       "now/202508312123 Yoga.md",
       "now/202508312124 Raise Savya.md",
@@ -8692,6 +8693,24 @@
       "snippet": "I feel overwhelmed by the amount of stuff that I need to read. It was the same reason why I tried current. I did not like the fact that it took the control away from me, but I liked the concept of it."
     }
   ],
+  "nordletter/nl132-gta-week": [
+    {
+      "slug": "/nordletter/do-the-bare-minimum/",
+      "title": "Do the Bare Minimum",
+      "description": "When your kid is sick and your routine falls apart, doing the bare minimum is enough",
+      "category": "nordletter",
+      "created": "2026-12-05T10:47:00.000Z",
+      "snippet": "We have walked in the evenings, though. And, I have continued doing my at least one lesson of CKA each day. These things tend to accumulate over time."
+    },
+    {
+      "slug": "/nordletter/what-happens-after-part-iii/",
+      "title": "What Comes After Part III",
+      "description": "A quiet birthday spent at home and why recommending things is hard",
+      "category": "nordletter",
+      "created": "2026-11-28T12:36:00.000Z",
+      "snippet": "I said, \"Did you not read my last NordLetter? I have been playing GTA since it came out. What I'm getting is the Apple Watch Series 12. Prerna is gifting me one.\""
+    }
+  ],
   "nordletter/a-happy-new-year": [
     {
       "slug": "/nordletter/happy-new-year/",
@@ -10421,16 +10440,6 @@
       "category": "nordletter",
       "created": "2026-06-07T17:38:19.000Z",
       "snippet": "I had no idea then where would I go. Last year, we were in Manhattan. I wrote about it across four different posts. This year there are no such concrete plans. Prerna had mentioned Prague at some point, I had mentioned Barcelona, a friend lives there. We could just go visit her."
-    }
-  ],
-  "nordletter/nl132-gta-week": [
-    {
-      "slug": "/nordletter/what-happens-after-part-iii/",
-      "title": "What Comes After Part III",
-      "description": "A quiet birthday spent at home and why recommending things is hard",
-      "category": "nordletter",
-      "created": "2026-11-28T12:36:00.000Z",
-      "snippet": "I said, \"Did you not read my last NordLetter? I have been playing GTA since it came out. What I'm getting is the Apple Watch Series 12. Prerna is gifting me one.\""
     }
   ],
   "bookshelf/finland-culture-smart": [
