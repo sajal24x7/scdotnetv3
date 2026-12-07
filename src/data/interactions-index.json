@@ -545,6 +545,21 @@
       "status": "approved"
     }
   ],
+  "haiku/gravel-like-stars": [
+    {
+      "id": "bluesky:like:3n42c4kycbj2w:did:plc:hz3thvwswybpm2jskkwl4hgv",
+      "type": "like",
+      "platform": "bluesky",
+      "author": {
+        "name": "Maciek Hamela",
+        "url": "https://bsky.app/profile/maciekhamela.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hz3thvwswybpm2jskkwl4hgv/bafkreibtiam7b2763vkuqm34s7tdhrpg4avhdxpzq6f3f6incjjys3a7oa"
+      },
+      "url": "https://bsky.app/profile/maciekhamela.bsky.social",
+      "published": "2026-12-07T03:04:35.129Z",
+      "status": "approved"
+    }
+  ],
   "haiku/i-almost-slipped": [
     {
       "id": "bluesky:like:3n35ujalnx62g:did:plc:4hi2oj4spvsud6tpbdv37lec",

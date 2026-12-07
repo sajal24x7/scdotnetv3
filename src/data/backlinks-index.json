@@ -1298,6 +1298,7 @@
       "haiku/202611262208 Full moon up above..md",
       "haiku/202611272238 Polar winter is here.md",
       "haiku/202612042231 Land splits in two.md",
+      "haiku/202612062252 Gravel, like stars.md",
       "micro/202506231350 India is mapping urban heat vulnerability down to the building level.md",
       "micro/202506241124 Using AI right now.md",
       "micro/202507011326 Tolls are a way to pay for content in the AI era on the web.md",
@@ -1742,6 +1743,7 @@
       "micro/202612012146 The Genius of GTA.md",
       "micro/202612012301 How to use LLMs well.md",
       "micro/202612050038 Qualities of a good boss.md",
+      "micro/202612062041 Mark item as read when you scroll past it.md",
       "nordletter/202401272012 NL1 - Celebrating Sakraat in Finland.md",
       "nordletter/202402031835 NL2 - I miss walking.md",
       "nordletter/202402142200 NL3 - Year One.md",
@@ -2641,6 +2643,11 @@
       "til/202612012019 How to create custom resources in Kubernetes.md",
       "til/202612021802 Controllers in Kubernetes.md",
       "til/202612032056 How storage works in docker.md",
+      "til/202612061519 Volumes in Kubernetes.md",
+      "til/202612061544 Persistent Volumes.md",
+      "til/202612061547 Persistent Volume Claims in Kubernetes.md",
+      "til/202612061614 How to create a persistent volume.md",
+      "til/202612061615 How to create and use a PVC in Kubernetes.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -4953,6 +4960,22 @@
   ],
   "til/kubernetes": [
     {
+      "slug": "/til/persistent-volume-claims-in-kubernetes/",
+      "title": "Persistent Volume Claims in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:47:00.000Z",
+      "snippet": "They are like pod definition files, which allow to use the storage configured as persistent volumes in Kubernetes."
+    },
+    {
+      "slug": "/til/volumes-in-kubernetes/",
+      "title": "Volumes in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:19:00.000Z",
+      "snippet": "Volumes in Kubernetes allow a way for containers in pods to access and share data via the filesystem. This solves the problem of storage in containers, that is :"
+    },
+    {
       "slug": "/til/controllers-in-kubernetes/",
       "title": "Controllers in Kubernetes",
       "description": "Controllers in Kubernetes",
@@ -7062,6 +7085,32 @@
       "snippet": "To create a ConfigMap in Kubernetes:"
     }
   ],
+  "til/persistent-volumes": [
+    {
+      "slug": "/til/how-to-create-and-use-a-pvc-in-kubernetes/",
+      "title": "How to Create and Use a PVC in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T14:15:00.000Z",
+      "snippet": "To create a PVC to use PV"
+    },
+    {
+      "slug": "/til/how-to-create-a-persistent-volume/",
+      "title": "How to Create a Persistent Volume",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T14:14:00.000Z",
+      "snippet": "To create a persistent volume:"
+    },
+    {
+      "slug": "/til/persistent-volume-claims-in-kubernetes/",
+      "title": "Persistent Volume Claims in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:47:00.000Z",
+      "snippet": "They are like pod definition files, which allow to use the storage configured as persistent volumes in Kubernetes."
+    }
+  ],
   "til/rolebinding-in-kubernetes": [
     {
       "slug": "/til/how-to-create-a-role-binding-in-kubernetes/",
@@ -7080,6 +7129,16 @@
       "category": "til",
       "created": "2026-11-25T13:53:00.000Z",
       "snippet": "To create a service account:"
+    }
+  ],
+  "til/persistent-volume-claims-in-kubernetes": [
+    {
+      "slug": "/til/how-to-create-and-use-a-pvc-in-kubernetes/",
+      "title": "How to Create and Use a PVC in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T14:15:00.000Z",
+      "snippet": "To create a PVC to use PV"
     }
   ],
   "til/custom-resources-in-kubernetes": [
@@ -7167,6 +7226,30 @@
     }
   ],
   "til/pods": [
+    {
+      "slug": "/til/persistent-volume-claims-in-kubernetes/",
+      "title": "Persistent Volume Claims in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:47:00.000Z",
+      "snippet": "They are like pod definition files, which allow to use the storage configured as persistent volumes in Kubernetes."
+    },
+    {
+      "slug": "/til/persistent-volumes/",
+      "title": "Persistent Volumes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:44:00.000Z",
+      "snippet": "Instead of having to configure and manage volumes on pod level, admins provision storage in form of persistent volumes. Their lifecycle is independent of any individual pod that uses the volumes."
+    },
+    {
+      "slug": "/til/volumes-in-kubernetes/",
+      "title": "Volumes in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:19:00.000Z",
+      "snippet": "Volumes in Kubernetes allow a way for containers in pods to access and share data via the filesystem. This solves the problem of storage in containers, that is :"
+    },
     {
       "slug": "/til/multi-container-pods/",
       "title": "Multi-container Pods",
@@ -7323,6 +7406,16 @@
       "snippet": "Entra Self Service Password Reset"
     }
   ],
+  "til/volumes-in-kubernetes": [
+    {
+      "slug": "/til/persistent-volumes/",
+      "title": "Persistent Volumes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:44:00.000Z",
+      "snippet": "Instead of having to configure and manage volumes on pod level, admins provision storage in form of persistent volumes. Their lifecycle is independent of any individual pod that uses the volumes."
+    }
+  ],
   "til/create-public-ip-address-in-azure": [
     {
       "slug": "/til/public-ip-address-allows-inbound-access-based-on-tier-in-azure/",
@@ -7474,6 +7567,16 @@
       "category": "til",
       "created": "2024-07-15T16:08:00.000Z",
       "snippet": "Create VNet Peering in Azure"
+    }
+  ],
+  "til/how-storage-works-in-docker": [
+    {
+      "slug": "/til/volumes-in-kubernetes/",
+      "title": "Volumes in Kubernetes",
+      "description": "",
+      "category": "til",
+      "created": "2026-12-06T13:19:00.000Z",
+      "snippet": "Volumes in Kubernetes allow a way for containers in pods to access and share data via the filesystem. This solves the problem of storage in containers, that is :"
     }
   ],
   "bookshelf/how-linux-works": [
