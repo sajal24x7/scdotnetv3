@@ -1520,6 +1520,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/aficionado-2026-12-06",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-06"
+		},
+		"debonair": {
+			"word": "debonair",
+			"pos": "other",
+			"gloss": " adjective Debonair describes someone who may, by definition, also be called fashionable, attractive, and confident.",
+			"pronunciation": "deb-uh-NAIR",
+			"example": "Now a professional dancer himself, Raul remembers idolizing Gene Kelly, Gregory Hines, and other debonair performers as a child.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/debonair-2026-12-07",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-07"
 		}
 	}
 }
