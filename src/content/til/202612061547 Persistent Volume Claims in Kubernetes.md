@@ -1,12 +1,10 @@
 ---
-title: Persistent Volume Claims in Kubernetes
-slug: persistent-volume-claims-in-kubernetes
-created: 2026-12-06T13:47:00.000Z
-updated: 2026-12-06T14:22:08.000Z
+title: "Persistent Volume Claims in Kubernetes"
+slug: "persistent-volume-claims-in-kubernetes"
+created: 2026-12-06T15:47:00+02:00
+updated: 2026-12-07T22:24:01+02:00
 category: til
-tags:
-  - k8s
-  - storage
+tags: ["k8s", "storage"]
 syndicationUrls:
   - 'https://mastodon.social/@sajal24x7/117741248547981120'
   - 'https://bsky.app/profile/sajalchoudhary.net/post/3n3znswfvsh2f'
@@ -38,4 +36,18 @@ spec:
       release: "stable"
     matchExpressions:
       - {key: environment, operator: In, values: [dev]}
+```
+
+```yaml
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: local-pvc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 500Mi
+  storageClassName: local-path
 ```
