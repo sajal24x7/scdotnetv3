@@ -1,10 +1,16 @@
 ---
-title: "Storage Classes in Kubernetes"
-slug: "storage-classes-in-kubernetes"
-created: 2026-12-07T22:05:00+02:00
-updated: 2026-12-07T22:33:09+02:00
+title: Storage Classes in Kubernetes
+slug: storage-classes-in-kubernetes
+created: 2026-12-07T20:05:00.000Z
+updated: 2026-12-07T20:33:09.000Z
 category: til
-tags: ["k8s", "storage"]
+tags:
+  - k8s
+  - storage
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117748768481225689'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n44yolkx5o2t'
+  - 'https://www.threads.com/@sajal24x7/post/DgrIbyijmca'
 ---
 Storage Classes provide a way for admins to specify what classes of storage they offer. Like the different IOPS based tiers we have in on-premise setups.
 
