@@ -1530,6 +1530,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/debonair-2026-12-07",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-07"
+		},
+		"vis-vis": {
+			"word": "vis-à-vis",
+			"pos": "other",
+			"gloss": " preposition Vis-à-vis is a preposition meaning “in relation to.” It can also be used to mean “as compared with.”",
+			"pronunciation": "VEEZ-uh-VEE",
+			"example": "The candidate was asked where they stood vis-à-vis plans to develop the old warehouse district into a commercial center. // Interactions between people felt more authentic on the new app vis-à-vis other social media platforms.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/vis-vis-2026-12-08",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-08"
 		}
 	}
 }
