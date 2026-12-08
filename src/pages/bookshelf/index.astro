@@ -245,6 +245,7 @@ const sectionLandingProps = createSectionLandingProps({
                     data-genre={book.data.genre ?? ''}
                     data-status={bookStatus}
                     data-format={book.data.format ?? ''}
+                    data-platform={book.data.platform ?? ''}
                     data-rating={book.data.rating ?? ''}
                     data-tags={Array.isArray(book.data.tags) ? book.data.tags.join(',') : ''}
                     data-series={bookSeries}

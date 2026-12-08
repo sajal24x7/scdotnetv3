@@ -67,6 +67,7 @@ const SHELF_CONFIG: Record<string, ShelfConfig> = {
         chips: (data) => [
             { kind: 'genre', label: 'Genre', value: upper(data.genre) },
             { kind: 'format', label: 'Format', value: bookFormatLabel(data.format) },
+            { kind: 'format', label: 'Platform', value: upper(data.platform) },
             ratingChip(data),
             { kind: 'timeline', label: 'Read', value: readTimeline(data) }
         ]
