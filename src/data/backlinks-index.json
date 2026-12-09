@@ -639,6 +639,11 @@
       "bookshelf/202612021835 The Coding Career Handbook.md",
       "bookshelf/202612072252 Four Thousand Weeks.md",
       "bookshelf/202612080803 Just for fun.md",
+      "bookshelf/202612082046 Peopleware.md",
+      "bookshelf/202612091311 Crucial Conversations.md",
+      "bookshelf/202612091315 Dare To Lead.md",
+      "bookshelf/202612091315 The Infinite Game.md",
+      "bookshelf/202612091316 Multipliers.md",
       "colophon/202407151553 Colophon.md",
       "colophon/202511261617 Astro years.md",
       "evergreen/202406301304 Zettelkasten.md",
@@ -699,6 +704,8 @@
       "evergreen/202610132000 Working memory is a hindrance to learning.md",
       "evergreen/202610132010 Strategies for reading long things.md",
       "evergreen/202610221127 A good strategy for when you don’t know what to do in a meeting.md",
+      "evergreen/202612082040 Peter Principle-2.md",
+      "evergreen/202612082040 Peter Principle.md",
       "filmshelf/201812311200 Mowgli Legend of the Jungle.md",
       "filmshelf/201901061200 Black Mirror Bandersnatch.md",
       "filmshelf/201901141200 Hate Story.md",
@@ -8741,6 +8748,22 @@
     }
   ],
   "bookshelf/the-coding-career-handbook": [
+    {
+      "slug": "/evergreen/peter-principle/",
+      "title": "Peter Principle",
+      "description": "",
+      "category": "evergreen",
+      "created": "2026-12-08T18:40:00.000Z",
+      "snippet": "Read about this first in The Coding Career Handbook."
+    },
+    {
+      "slug": "/evergreen/peter-principle-2/",
+      "title": "Peter Principle-2",
+      "description": "",
+      "category": "evergreen",
+      "created": "2026-12-08T18:40:00.000Z",
+      "snippet": "Read about this first in The Coding Career Handbook."
+    },
     {
       "slug": "/micro/qualities-of-a-good-boss/",
       "title": "Qualities of a Good Boss",
