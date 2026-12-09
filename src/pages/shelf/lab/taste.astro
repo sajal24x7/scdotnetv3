@@ -1,0 +1,64 @@
+---
+// MOCKUP ONLY. Design C: lead with taste, not chronology.
+import LabFrame from '../../../components/shelf/lab/LabFrame.astro';
+import LabWall from '../../../components/shelf/lab/LabWall.astro';
+import ShelfTile from '../../../components/shelf/ShelfTile.astro';
+import { buildLabEntries, TYPE_LABEL, type LabEntry } from '../../../components/shelf/lab/buildEntries';
+
+const { entries, allPosts } = await buildLabEntries();
+const finished = entries.filter((e) => e.status === 'finished');
+const loved = finished.filter((e) => e.rating === 'love');
+const lovedWithWords = loved.filter((e) => e.excerpt).slice(0, 6);
+const shownIds = new Set(lovedWithWords.map((e) => e.id));
+const lovedRest = loved.filter((e) => !shownIds.has(e.id));
+const notes = finished.filter((e) => e.excerpt && e.rating !== 'love').slice(0, 6);
+
+// Latest watch of anything returned to.
+const seen = new Set<string>();
+const returned: LabEntry[] = [];
+for (const e of finished) {
+    if (e.repeatCount < 2) continue;
+    const key = e.type + e.title.toLowerCase() + (e.badge ?? '');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    returned.push(e);
+}
+---
+<LabFrame title="Taste" slug="taste" question="What does he love, and what would he tell me to try?" allPosts={allPosts}>
+  <p class="lab-lede">{loved.length} things I loved out of {finished.length} finished. Start here.</p>
+
+  {[{ title: 'Loved, in my words', list: lovedWithWords }, { title: 'Things I had something to say about', list: notes }].map((block) => (
+    <section class="lab-section">
+      <div class="lab-head"><h2>{block.title}</h2></div>
+      <ul class="lab-loved">
+        {block.list.map((e) => (
+          <li class="lab-loved__item">
+            <ShelfTile title={e.title} href={e.href} cover={e.cover} badge={e.badge} personFilter={e.personFilter} rating={e.rating} status={e.status} repeat={e.repeat} />
+            <div class="lab-loved__text">
+              <p class="lab-kicker">{TYPE_LABEL[e.type]} · {e.year}</p>
+              <h3><a href={e.href}>{e.title}{e.badge ? ` · ${e.badge}` : ''}</a></h3>
+              {e.people.length > 0 && <p class="lab-by">{e.people.join(', ')}</p>}
+              <blockquote>{e.excerpt}</blockquote>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <section class="lab-section">
+    <div class="lab-head"><h2>Every other love</h2><span class="lab-meta">{lovedRest.length}</span></div>
+    <LabWall entries={lovedRest} size="wall" />
+  </section>
+
+  {returned.length > 0 && (
+    <section class="lab-section">
+      <div class="lab-head"><h2>Came back to</h2><span class="lab-meta">Rereads and rewatches</span></div>
+      <LabWall entries={returned.slice(0, 10)} size="wall" />
+    </section>
+  )}
+
+  <section class="lab-section">
+    <div class="lab-head"><h2>The full log</h2><a class="lab-more" href="/shelf/">Everything, by year →</a></div>
+  </section>
+</LabFrame>

@@ -1,0 +1,57 @@
+---
+// MOCKUP ONLY. Design D: the current year as a diary, past years as chapters.
+import LabFrame from '../../../components/shelf/lab/LabFrame.astro';
+import LabWall from '../../../components/shelf/lab/LabWall.astro';
+import { buildLabEntries, countLine } from '../../../components/shelf/lab/buildEntries';
+
+const { entries, allPosts } = await buildLabEntries();
+const visible = entries.filter((e) => e.status !== 'paused');
+const year = visible[0]?.year ?? new Date().getFullYear();
+const current = visible.filter((e) => e.year === year);
+const monthKey = (d: Date) => d.toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' });
+const months = [...new Set(current.map((e) => monthKey(e.date)))];
+const pastYears = [...new Set(visible.filter((e) => e.year < year).map((e) => e.year))];
+const loveFirst = (a: any, b: any) => (b.rating === 'love' ? 1 : 0) - (a.rating === 'love' ? 1 : 0);
+---
+<LabFrame title="Chapters" slug="chapters" question="What has his year looked like?" allPosts={allPosts}>
+  <section class="lab-section">
+    <div>
+      <p class="lab-kicker">This year</p>
+      <div class="lab-head"><h2 style="font-size:var(--text-huge)">{year}</h2></div>
+      <p class="lab-lede">{countLine(current)} so far.</p>
+    </div>
+    <div>
+      {months.map((m) => {
+        const list = current.filter((e) => monthKey(e.date) === m);
+        return (
+          <div class="lab-month">
+            <div><h3>{m}</h3><p>{countLine(list) || 'In progress'}</p></div>
+            <LabWall entries={list} size="wall" />
+          </div>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="lab-section">
+    <div class="lab-head"><h2>Earlier chapters</h2></div>
+    <ul class="lab-years">
+      {pastYears.map((y) => {
+        const list = visible.filter((e) => e.year === y);
+        const picks = [...list].filter((e) => e.cover).sort(loveFirst).slice(0, 6);
+        return (
+          <li class="lab-yearcard">
+            <a href={`/shelf/#shelf-${y}`}>
+              <div class="lab-yearcard__collage">
+                {picks.map((e) => <img src={e.cover!.src} alt="" loading="lazy" />)}
+                {Array.from({ length: Math.max(0, 6 - picks.length) }).map(() => <span />)}
+              </div>
+              <strong>{y}</strong>
+              <small>{countLine(list)}</small>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+</LabFrame>

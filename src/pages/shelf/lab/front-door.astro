@@ -1,0 +1,68 @@
+---
+// MOCKUP ONLY. Design B: /shelf as the front door to four shelves.
+import LabFrame from '../../../components/shelf/lab/LabFrame.astro';
+import LabWall from '../../../components/shelf/lab/LabWall.astro';
+import { buildLabEntries, plural, type EntryType } from '../../../components/shelf/lab/buildEntries';
+
+const { entries, allPosts } = await buildLabEntries(true);
+const thisYear = new Date().getFullYear();
+const shelves: { type: EntryType; name: string; href: string; queueLabel: string; noun: [string, string] }[] = [
+    { type: 'book', name: 'Books', href: '/bookshelf/', queueLabel: 'To read', noun: ['book', 'books'] },
+    { type: 'film', name: 'Film', href: '/filmshelf/', queueLabel: 'To watch', noun: ['film', 'films'] },
+    { type: 'tv', name: 'TV', href: '/tvshelf/', queueLabel: 'To watch', noun: ['season', 'seasons'] },
+    { type: 'game', name: 'Games', href: '/gameshelf/', queueLabel: 'To play', noun: ['game', 'games'] },
+];
+const done = entries.filter((e) => e.status === 'finished');
+const stats = [
+    { n: done.filter((e) => e.year === thisYear).length, label: `finished in ${thisYear}` },
+    { n: entries.filter((e) => e.status === 'started').length, label: 'in progress' },
+    { n: entries.filter((e) => e.status === 'todo').length, label: 'in the queue' },
+    { n: done.length, label: 'finished, all time' },
+];
+---
+<LabFrame title="Front door" slug="front-door" question="Where do I go to see his books, films, TV or games?" allPosts={allPosts}>
+  <ul class="lab-stats">
+    {stats.map((s) => <li><strong>{s.n}</strong><span>{s.label}</span></li>)}
+  </ul>
+
+  {shelves.map((shelf) => {
+    const mine = entries.filter((e) => e.type === shelf.type);
+    const now = mine.filter((e) => e.status === 'started');
+    const finished = mine.filter((e) => e.status === 'finished');
+    const queue = mine.filter((e) => e.status === 'todo').sort((a, b) => b.created.getTime() - a.created.getTime());
+    const yearCount = finished.filter((e) => e.year === thisYear).length;
+    const lead = now.length ? now.slice(0, 2) : finished.slice(0, 1);
+    const leadIds = new Set(lead.map((e) => e.id));
+    const recent = finished.filter((e) => !leadIds.has(e.id)).slice(0, 8);
+    return (
+      <section class="lab-section">
+        <div class="lab-head">
+          <h2>{shelf.name}</h2>
+          <span class="lab-meta">{plural(yearCount, ...shelf.noun)} this year · {finished.length} in total</span>
+          <a class="lab-more" href={shelf.href}>All {shelf.name.toLowerCase()} →</a>
+        </div>
+        <div class="lab-row">
+          <div class="lab-row__now">
+            <p class="lab-label">{now.length ? 'Now' : 'Last finished'}</p>
+            <LabWall entries={lead} size="wall" />
+          </div>
+          <div class="lab-row__recent">
+            <p class="lab-label" style="margin-bottom:0.75rem">Recently</p>
+            <LabWall entries={recent} size="wall" />
+          </div>
+        </div>
+        {queue.length > 0 && (
+          <div class="lab-upnext">
+            <span class="lab-label">{shelf.queueLabel} · {queue.length}</span>
+            {queue.slice(0, 10).map((e) => (
+              <a class="lab-dense" href={e.href} title={e.title}>
+                {e.cover ? <img src={e.cover.src} alt={e.title} /> : <span class="lab-dense__placeholder">{e.title}</span>}
+              </a>
+            ))}
+            <a href={`${shelf.href}queue/`}>Queue →</a>
+          </div>
+        )}
+      </section>
+    );
+  })}
+</LabFrame>

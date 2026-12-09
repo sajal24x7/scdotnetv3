@@ -1,0 +1,41 @@
+---
+// MOCKUP ONLY: page shell for the /shelf/lab/ design explorations.
+import '../../../styles/shelf-wall.css';
+import './lab.css';
+import Layout from '../../../layouts/Layout.astro';
+import ShelfTabNav from '../ShelfTabNav.astro';
+
+interface Props {
+    title: string;
+    slug: string;
+    question: string;
+    allPosts: any[];
+}
+const { title, slug, question, allPosts } = Astro.props;
+const designs = [
+    { slug: 'tiers', label: 'A · Tiers' },
+    { slug: 'front-door', label: 'B · Front door' },
+    { slug: 'taste', label: 'C · Taste' },
+    { slug: 'chapters', label: 'D · Chapters' },
+];
+---
+<Layout
+  title={`Shelf lab: ${title}`}
+  description="Shelf page design mockup"
+  currentPage="/shelf/"
+  pageWrapper={{ maxWidth: '7xl', padding: 'none', centered: true, grid: { gap: 'loose', padding: 'narrow' } }}
+  allPosts={allPosts}
+>
+  <meta slot="head" name="robots" content="noindex" />
+  <div class="lab-page">
+    <nav class="lab-switch" aria-label="Mockups">
+      <span class="lab-switch__tag">Mockup</span>
+      {designs.map((d) => (
+        <a href={`/shelf/lab/${d.slug}/`} aria-current={d.slug === slug ? 'page' : undefined}>{d.label}</a>
+      ))}
+    </nav>
+    <p class="lab-question"><span>This page answers:</span> {question}</p>
+    <div class="lab-tabs"><ShelfTabNav currentTab="all" /></div>
+    <slot />
+  </div>
+</Layout>

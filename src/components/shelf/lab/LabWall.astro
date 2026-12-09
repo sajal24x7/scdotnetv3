@@ -1,0 +1,48 @@
+---
+// MOCKUP ONLY: a cover wall of ShelfTiles with a size variant.
+import ShelfTile from '../ShelfTile.astro';
+import type { LabEntry } from './buildEntries';
+
+interface Props {
+    entries: LabEntry[];
+    /** feature: 2-4 big covers; wall: the current 5-up; dense: covers only, 8-10 up. */
+    size?: 'feature' | 'wall' | 'dense';
+    showDate?: boolean;
+}
+const { entries, size = 'wall' } = Astro.props;
+---
+<ul class={`shelf-wall lab-wall lab-wall--${size}`}>
+  {entries.map((e) => (
+    <li class="shelf-wall__item">
+      {size === 'dense' ? (
+        <a class="lab-dense" href={e.href} title={`${e.title}${e.badge ? ` · ${e.badge}` : ''}`}>
+          {e.cover ? (
+            <img src={e.cover.src} alt={e.title} loading="lazy" width="160" height="240" />
+          ) : (
+            <span class="lab-dense__placeholder">{e.title}</span>
+          )}
+          {e.badge && <span class="shelf-tile__badge">{e.badge}</span>}
+        </a>
+      ) : (
+        <ShelfTile
+          title={e.title}
+          href={e.href}
+          cover={e.cover}
+          badge={e.badge}
+          people={e.people}
+          personFilter={e.personFilter}
+          series={e.series}
+          seriesNumber={e.seriesNumber}
+          subtitle={e.subtitle}
+          status={e.status}
+          statusLabel={e.statusLabel}
+          rating={e.rating}
+          genre={e.genre}
+          repeat={e.repeat}
+          notes={e.notes}
+          date={e.date}
+        />
+      )}
+    </li>
+  ))}
+</ul>

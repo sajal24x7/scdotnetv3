@@ -1,0 +1,77 @@
+---
+// MOCKUP ONLY. Design A: Now / Recently / Archive.
+import LabFrame from '../../../components/shelf/lab/LabFrame.astro';
+import LabWall from '../../../components/shelf/lab/LabWall.astro';
+import { buildLabEntries, countLine } from '../../../components/shelf/lab/buildEntries';
+
+const { entries, allPosts } = await buildLabEntries();
+const now = entries.filter((e) => e.status === 'started');
+const paused = entries.filter((e) => e.status === 'paused');
+const finished = entries.filter((e) => e.status === 'finished');
+
+const latest = finished[0]?.date ?? new Date();
+const cutoff = new Date(latest.getTime() - 120 * 864e5);
+let recent = finished.filter((e) => e.date >= cutoff);
+if (recent.length < 10) recent = finished.slice(0, 10);
+recent = recent.slice(0, 20);
+const recentIds = new Set(recent.map((e) => e.id + e.date.toISOString()));
+const archive = finished.filter((e) => !recentIds.has(e.id + e.date.toISOString()));
+const years = [...new Set(archive.map((e) => e.year))];
+const PREVIEW = 30;
+---
+<LabFrame title="Tiers" slug="tiers" question="What is Sajal into right now, and what came just before?" allPosts={allPosts}>
+  <section class="lab-section">
+    <div class="lab-head">
+      <h2>Now</h2>
+      <span class="lab-meta">{now.length} in progress</span>
+    </div>
+    <LabWall entries={now} size="feature" />
+    {paused.length > 0 && (
+      <div class="lab-upnext">
+        <span class="lab-label">On hold</span>
+        {paused.slice(0, 15).map((e) => (
+          <a class="lab-dense" href={e.href} title={e.title}>
+            {e.cover ? <img src={e.cover.src} alt={e.title} /> : <span class="lab-dense__placeholder">{e.title}</span>}
+          </a>
+        ))}
+      </div>
+    )}
+  </section>
+
+  <section class="lab-section">
+    <div class="lab-head">
+      <h2>Recently finished</h2>
+      <span class="lab-meta">{countLine(recent)}</span>
+    </div>
+    <LabWall entries={recent} size="wall" />
+  </section>
+
+  <section class="lab-section">
+    <div class="lab-head">
+      <h2>Archive</h2>
+      <span class="lab-meta">{archive.length} more, back to {years[years.length - 1]}</span>
+    </div>
+    <div>
+      {years.map((year) => {
+        const list = archive.filter((e) => e.year === year);
+        return (
+          <div class="lab-archive-year">
+            <div>
+              <h3>{year}</h3>
+              <p>{countLine(list)}</p>
+            </div>
+            <div>
+              <LabWall entries={list.slice(0, PREVIEW)} size="dense" />
+              {list.length > PREVIEW && (
+                <details>
+                  <summary>Show all {list.length}</summary>
+                  <div style="margin-top:0.7rem"><LabWall entries={list.slice(PREVIEW)} size="dense" /></div>
+                </details>
+              )}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+</LabFrame>
