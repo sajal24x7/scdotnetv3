@@ -1550,6 +1550,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/orotund-2026-12-09",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-09"
+		},
+		"beguile": {
+			"word": "beguile",
+			"pos": "other",
+			"gloss": " verb To beguile someone is to attract or interest them, or to trick or deceive them.",
+			"pronunciation": "bih-GHYLE",
+			"example": "He beguiled the audience with his smooth and seductive voice. // She was cunning enough to beguile her classmates into doing the work for her.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/beguile-2026-12-10",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-10"
 		}
 	}
 }
