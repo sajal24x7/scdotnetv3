@@ -1,10 +1,16 @@
 ---
-title: "Gemini Transcription Models Are Built Right Into the App"
-slug: "gemini-transcription-models-are-built-right-into-the-app"
-created: 2026-12-10T22:13:00+02:00
-updated: 2026-12-10T22:14:49+02:00
+title: Gemini Transcription Models Are Built Right Into the App
+slug: gemini-transcription-models-are-built-right-into-the-app
+created: 2026-12-10T20:13:00.000Z
+updated: 2026-12-10T20:14:49.000Z
 category: micro
-tags: ["google", "gemini"]
+tags:
+  - google
+  - gemini
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117766105733942542'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n4ep2o2gzx2o'
+  - 'https://www.threads.com/@sajal24x7/post/DgzBA-4FSZD'
 ---
 [Google’s new Gemini transcription models are built right into the app by Jay Peters](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)
 
