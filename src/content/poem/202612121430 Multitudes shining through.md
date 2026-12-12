@@ -3,7 +3,7 @@ title: "Multitudes Shining Through"
 slug: "multitudes-shining-through"
 created: 2026-12-12T14:30:00+02:00
 updated: 2026-12-12T14:34:53+02:00
-category: poems
+category: poem
 tags: ["sky", "stars"]
 image: https://storage.sajalchoudhary.net/images/2026/12/multitudes-01.jpeg
 ---
