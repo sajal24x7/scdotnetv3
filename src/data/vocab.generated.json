@@ -1560,6 +1560,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/beguile-2026-12-10",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-10"
+		},
+		"sophistry": {
+			"word": "sophistry",
+			"pos": "other",
+			"gloss": " noun Sophistry is a formal word that refers to the use of reasoning or arguments that sound correct but are actually false. It can also refer to the false reason or argument itself.",
+			"pronunciation": "SAH-fuh-stree",
+			"example": "The professor challenged the student’s arguments, insisting they were based on sophistry and could be easily disproven.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/sophistry-2026-12-11",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-11"
 		}
 	}
 }
