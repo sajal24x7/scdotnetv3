@@ -590,6 +590,21 @@
       "status": "approved"
     }
   ],
+  "haiku/it-snowed-all-day-today": [
+    {
+      "id": "bluesky:like:3n4gjwayxs32f:did:plc:4hi2oj4spvsud6tpbdv37lec",
+      "type": "like",
+      "platform": "bluesky",
+      "author": {
+        "name": "mrwamble.bsky.social",
+        "url": "https://bsky.app/profile/mrwamble.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4hi2oj4spvsud6tpbdv37lec/bafkreicbtaismqw35qpagmm5tzthl7mkqol7pxskz2yibppd3euyrgoqoy"
+      },
+      "url": "https://bsky.app/profile/mrwamble.bsky.social",
+      "published": "2026-12-12T03:46:47.377Z",
+      "status": "approved"
+    }
+  ],
   "haiku/land-splits-in-two": [
     {
       "id": "bluesky:like:3n3unvhkawp2o:did:plc:4hi2oj4spvsud6tpbdv37lec",
