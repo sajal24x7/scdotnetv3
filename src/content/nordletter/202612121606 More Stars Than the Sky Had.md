@@ -7,7 +7,7 @@ category: nordletter
 tags: ["winter", "päiväkoti", "parenting", "finland", "sky", "poems"]
 description: A freezing pikkujoulu at my son's daycare, warm glögi, and a photo with more stars than I remember
 edition: 135
-image: ""
+image: "https://storage.sajalchoudhary.net/images/2026/12/nl135-04.jpeg"
 ---
 Hello from my home in Helsinki! This is NordLetter #135, a weekly newsletter on living and walking in Finland.
 
