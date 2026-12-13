@@ -1570,6 +1570,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/sophistry-2026-12-11",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-11"
+		},
+		"labile": {
+			"word": "labile",
+			"pos": "other",
+			"gloss": " adjective Someone or something described as labile is readily open or prone to change. Labile can also be used to describe things that are readily or continually undergoing chemical, physical, or biological change or breakdown.",
+			"pronunciation": "LAY-byle",
+			"example": "He's known for being somewhat labile, his moods seeming to change with the wind.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/labile-2026-12-12",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-12"
 		}
 	}
 }
