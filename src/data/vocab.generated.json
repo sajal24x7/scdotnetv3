@@ -1580,6 +1580,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/labile-2026-12-12",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-12"
+		},
+		"juncture": {
+			"word": "juncture",
+			"pos": "other",
+			"gloss": " noun Juncture refers to an important point in a process or activity, or to a junction, that is, a place where things join.",
+			"pronunciation": "JUNK-cher",
+			"example": "“At this juncture in the editing process,” said Philip, “it is important that all facts have been double-checked and sources verified.” // The city of Pittsburgh famously sits at the juncture of three rivers.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/juncture-2026-12-13",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-13"
 		}
 	}
 }
