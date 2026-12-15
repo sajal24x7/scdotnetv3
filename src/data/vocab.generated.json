@@ -1590,6 +1590,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/juncture-2026-12-13",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-13"
+		},
+		"quixotic": {
+			"word": "quixotic",
+			"pos": "other",
+			"gloss": " adjective Quixotic describes people and ideas that are foolishly impractical, especially as they pursue or relate to the pursuit of ideals. A quixotic person is often known for lofty romantic ideas or extravagantly chivalrous action. Quixotic can also describe things that are unpredictable.",
+			"pronunciation": "kwik-SAH-tik",
+			"example": "Although they lived on opposite ends of the world, they shared quixotic dreams about the future.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/quixotic-2026-12-15",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-15"
 		}
 	}
 }
