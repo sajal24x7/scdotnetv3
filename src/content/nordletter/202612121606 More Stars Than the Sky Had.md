@@ -1,13 +1,25 @@
 ---
-title: "More Stars Than the Sky Had"
-slug: "more-stars-than-the-sky-had"
-created: 2026-12-12T16:06:00+02:00
-updated: 2026-12-12T16:43:03+02:00
+title: More Stars Than the Sky Had
+slug: more-stars-than-the-sky-had
+created: 2026-12-12T14:06:00.000Z
+updated: 2026-12-12T14:43:03.000Z
 category: nordletter
-tags: ["winter", "päiväkoti", "parenting", "finland", "sky", "poems"]
-description: A freezing pikkujoulu at my son's daycare, warm glögi, and a photo with more stars than I remember
+tags:
+  - winter
+  - päiväkoti
+  - parenting
+  - finland
+  - sky
+  - poems
+description: >-
+  A freezing pikkujoulu at my son's daycare, warm glögi, and a photo with more
+  stars than I remember
 edition: 135
-image: "https://storage.sajalchoudhary.net/images/2026/12/nl135-04.jpeg"
+image: 'https://storage.sajalchoudhary.net/images/2026/12/nl135-04.jpeg'
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117777458617935148'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n4jqfe6vlw2x'
+  - 'https://www.threads.com/@sajal24x7/post/Dg4LbZQG85L'
 ---
 Hello from my home in Helsinki! This is NordLetter #135, a weekly newsletter on living and walking in Finland.
 

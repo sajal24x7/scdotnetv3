@@ -1,11 +1,17 @@
 ---
-title: "Multitudes Shining Through"
-slug: "multitudes-shining-through"
-created: 2026-12-12T14:30:00+02:00
-updated: 2026-12-12T14:34:53+02:00
+title: Multitudes Shining Through
+slug: multitudes-shining-through
+created: 2026-12-12T12:30:00.000Z
+updated: 2026-12-12T12:34:53.000Z
 category: poem
-tags: ["sky", "stars"]
-image: https://storage.sajalchoudhary.net/images/2026/12/multitudes-01.jpeg
+tags:
+  - sky
+  - stars
+image: 'https://storage.sajalchoudhary.net/images/2026/12/multitudes-01.jpeg'
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117777459415097896'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n4jqfpxe3j2e'
+  - 'https://www.threads.com/@sajal24x7/post/Dg4Lc2SG4Jv'
 ---
 I saw a picture I had taken some time back, today.
 We had walked on the trail, 

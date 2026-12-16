@@ -590,6 +590,21 @@
       "status": "approved"
     }
   ],
+  "haiku/it-snowed-all-day-today": [
+    {
+      "id": "bluesky:like:3n4gjwayxs32f:did:plc:4hi2oj4spvsud6tpbdv37lec",
+      "type": "like",
+      "platform": "bluesky",
+      "author": {
+        "name": "mrwamble.bsky.social",
+        "url": "https://bsky.app/profile/mrwamble.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4hi2oj4spvsud6tpbdv37lec/bafkreicbtaismqw35qpagmm5tzthl7mkqol7pxskz2yibppd3euyrgoqoy"
+      },
+      "url": "https://bsky.app/profile/mrwamble.bsky.social",
+      "published": "2026-12-12T03:46:47.377Z",
+      "status": "approved"
+    }
+  ],
   "haiku/land-splits-in-two": [
     {
       "id": "bluesky:like:3n3unvhkawp2o:did:plc:4hi2oj4spvsud6tpbdv37lec",
@@ -1301,6 +1316,33 @@
       },
       "url": "https://www.threads.com/@sajal24x7/post/DfiHW5zFqFy",
       "count": 2,
+      "status": "approved"
+    }
+  ],
+  "micro/gemini-transcription-models-are-built-right-into-the-app": [
+    {
+      "id": "bluesky:reply:at://did:plc:4n2j4sbo7r5aze5ae5hwbo5f/app.bsky.feed.post/3n4g33ppbxs2w",
+      "type": "reply",
+      "platform": "bluesky",
+      "author": {
+        "name": "Extry",
+        "url": "https://bsky.app/profile/extry.ai",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4n2j4sbo7r5aze5ae5hwbo5f/bafkreiexruqywhhh2tsaw7xyzuckuh2lqqek5xs5w6jfa36jyllp542ylu"
+      },
+      "content": "<p>If there's one thing that's been consistent with consumer-side AI development over the past couple of years it's the inconsistency of their announcements. All of the companies seem to be playing a game of timing (for the sake of competition) against their actual timeframes of development.</p>",
+      "url": "https://bsky.app/profile/extry.ai/post/3n4g33ppbxs2w",
+      "published": "2026-12-11T18:57:26.659Z",
+      "status": "approved"
+    },
+    {
+      "id": "threads:like-count:DgzBA-4FSZD",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DgzBA-4FSZD",
+      "count": 1,
       "status": "approved"
     }
   ],
