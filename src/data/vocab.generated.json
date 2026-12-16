@@ -1610,6 +1610,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/nary-a-2026-12-14",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-14"
+		},
+		"frisson": {
+			"word": "frisson",
+			"pos": "other",
+			"gloss": " noun Frisson refers to a sudden strong feeling or emotion.",
+			"pronunciation": "free-SOHN (the second vowel is pronounced nasally)",
+			"example": "We felt a frisson of holiday cheer walking through the city park, which was festooned with whimsical decorations.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/frisson-2026-12-16",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-16"
 		}
 	}
 }
