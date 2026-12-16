@@ -1600,6 +1600,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/quixotic-2026-12-15",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-15"
+		},
+		"nary-a": {
+			"word": "nary a",
+			"pos": "other",
+			"gloss": " phrase The phrase nary a means “not a single.”",
+			"pronunciation": "NAIR-ee uh",
+			"example": "We made nary a sound while setting up the surprise party in the other room.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/nary-a-2026-12-14",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-14"
 		}
 	}
 }
