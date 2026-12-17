@@ -151,6 +151,34 @@
       "status": "approved"
     }
   ],
+  "blog/vibe-coding-finland-december-meetup": [
+    {
+      "id": "threads:reply:18130933139303544",
+      "type": "reply",
+      "platform": "threads",
+      "author": {
+        "name": "nomitravel_official",
+        "url": "https://www.threads.com/@nomitravel_official"
+      },
+      "content": "<p>Surprise talks are usually where the best ideas show up. Sounds like a solid way to close out the year. What was the one demo people kept talking about after?</p>",
+      "url": "https://www.threads.com/@nomitravel_official/post/DhB4qkxGH79",
+      "published": "2026-12-17T00:25:05.000Z",
+      "status": "approved"
+    },
+    {
+      "id": "bluesky:like:3n4t6fmvdcc2x:did:plc:ekj7pzxx6sowfqtxuzz6rf4e",
+      "type": "like",
+      "platform": "bluesky",
+      "author": {
+        "name": "Heiter",
+        "url": "https://bsky.app/profile/heiter-keit.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ekj7pzxx6sowfqtxuzz6rf4e/bafkreichwlvsii5xrjawlaqgrajsqyykh2a5foupb3tokmj6uasozubace"
+      },
+      "url": "https://bsky.app/profile/heiter-keit.bsky.social",
+      "published": "2026-12-17T07:06:00.644Z",
+      "status": "approved"
+    }
+  ],
   "blog/vibe-coding-november-meetup": [
     {
       "id": "threads:reply:18150362008604769",
