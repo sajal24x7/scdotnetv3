@@ -1,12 +1,22 @@
 ---
-title: "Vibe Coding Finland December Meetup"
-slug: "vibe-coding-finland-december-meetup"
-created: 2026-12-16T17:42:00+02:00
-updated: 2026-12-16T21:23:53+02:00
+title: Vibe Coding Finland December Meetup
+slug: vibe-coding-finland-december-meetup
+created: 2026-12-16T15:42:00.000Z
+updated: 2026-12-16T19:23:53.000Z
 category: blog
-tags: ["ai", "finland", "meetup", "vibe-coding-finland"]
-image: https://storage.sajalchoudhary.net/images/2026/12/vbcf-dec-01.jpeg
-description: The december edition of Vibe Coding Finland meetup did not disappoint. There were two excellent talks from Petri and Kaius plus a couple of surprise talks.
+tags:
+  - ai
+  - finland
+  - meetup
+  - vibe-coding-finland
+image: 'https://storage.sajalchoudhary.net/images/2026/12/vbcf-dec-01.jpeg'
+description: >-
+  The december edition of Vibe Coding Finland meetup did not disappoint. There
+  were two excellent talks from Petri and Kaius plus a couple of surprise talks.
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117798710562961030'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n4t6fmvdcc2x'
+  - 'https://www.threads.com/@sajal24x7/post/DhB18TcGdxa'
 ---
 
 At the Miltton campus - first time here. It is a large venue, the kind of place you can imaging keynote addresses taking place in. There was a nice screen LED or something with TVs on either side for people whose view to the stage would be blocked. Not a problem for me, I sat in the first row. My preference, not that anyone asked, is the second or third row.
