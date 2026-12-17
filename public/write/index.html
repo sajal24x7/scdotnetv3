@@ -21,9 +21,14 @@
   // theme.
   (function () {
     try {
+      // Named themes (src/data/themes.ts) keep to their light/dark base here.
+      // Keep this list in step with the dark-based themes there.
+      var DARK_THEMES = ['dark', 'aurora', 'marquee', 'phosphor'];
+      var LIGHT_THEMES = ['light', 'washi', 'library'];
       var stored = localStorage.getItem('theme');
-      var isDark = stored === 'dark' || stored === 'light'
-        ? stored === 'dark'
+      var known = DARK_THEMES.indexOf(stored) !== -1 || LIGHT_THEMES.indexOf(stored) !== -1;
+      var isDark = known
+        ? DARK_THEMES.indexOf(stored) !== -1
         : window.matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.classList.toggle('dark', isDark);
     } catch (e) {

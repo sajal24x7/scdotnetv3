@@ -67,18 +67,18 @@ const footerNavItems = [
 </footer>
 
 <style>
-    /* Deliberately always dark — a fixed footer band (reusing the site's own
-       dark-mode background) rather than following the light/dark toggle or
-       the randomized hero palette. */
+    /* Deliberately always dark: a fixed footer band (the --footer-* tokens,
+       which each theme in themes.css may retint) rather than following the
+       light/dark toggle or the randomized hero palette. */
     .site-footer {
-        background: rgb(35, 30, 28);
-        color: rgb(255, 250, 240);
-        border-color: rgb(85, 75, 70);
+        background: rgb(var(--footer-bg));
+        color: rgb(var(--footer-fg));
+        border-color: rgb(var(--footer-border));
     }
 
     .footer-nav a,
     .footer-stats-row p {
-        color: rgb(209, 213, 219);
+        color: rgb(var(--footer-muted));
     }
 
     .footer-nav a {
@@ -86,7 +86,7 @@ const footerNavItems = [
     }
 
     .footer-nav a:hover {
-        color: rgb(255, 250, 240);
+        color: rgb(var(--footer-fg));
     }
 
     /* Social icons in the footer on every breakpoint. On desktop they also
@@ -96,20 +96,20 @@ const footerNavItems = [
         display: flex;
         justify-content: center;
         padding-top: 1rem;
-        border-top: 1px solid rgb(85, 75, 70);
+        border-top: 1px solid rgb(var(--footer-border));
     }
 
     /* GitHub / Threads use currentColor — keep them light on the dark band. */
     .footer-socials-row :global(a) {
-        color: rgb(255, 250, 240);
+        color: rgb(var(--footer-fg));
     }
 
     .footer-accent {
-        color: rgb(var(--hero-dark));
+        color: rgb(var(--footer-accent));
     }
 
     .footer-streak-label {
-        color: rgb(var(--hero-dark));
+        color: rgb(var(--footer-accent));
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.04em;
@@ -127,15 +127,15 @@ const footerNavItems = [
         flex: 1;
         min-width: 0;
         padding: 0.5rem 0.875rem;
-        border: 1px solid rgb(85, 75, 70);
+        border: 1px solid rgb(var(--footer-border));
         border-radius: 0.5rem;
-        background: rgb(45, 38, 34);
-        color: rgb(255, 250, 240);
+        background: rgb(var(--footer-bg-raised));
+        color: rgb(var(--footer-fg));
         font-size: var(--text-small);
     }
 
     .footer-search-input::placeholder {
-        color: rgb(156, 163, 175);
+        color: rgb(var(--footer-placeholder));
     }
 
     .footer-search-btn {
@@ -145,15 +145,15 @@ const footerNavItems = [
         flex-shrink: 0;
         width: 2.25rem;
         height: 2.25rem;
-        border: 1px solid rgb(85, 75, 70);
+        border: 1px solid rgb(var(--footer-border));
         border-radius: 0.5rem;
-        color: rgb(255, 250, 240);
+        color: rgb(var(--footer-fg));
         background: transparent;
         cursor: pointer;
         transition: background-color 0.2s ease;
     }
 
     .footer-search-btn:hover {
-        background: rgb(45, 38, 34);
+        background: rgb(var(--footer-bg-raised));
     }
 </style>

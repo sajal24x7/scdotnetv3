@@ -1,6 +1,7 @@
 ---
 import '../../../styles/global.css';
 import TwentyNine from '../../../components/games/TwentyNine';
+import { THEME_BASES } from '../../../data/themes';
 ---
 
 <!DOCTYPE html>
@@ -12,10 +13,11 @@ import TwentyNine from '../../../components/games/TwentyNine';
     <title>29 — Card Game</title>
     <meta name="description" content="Play 29, a trick-taking card game for two pairs. Hidden trump, the royal pair, doubles and redoubles." />
     <!-- Fonts are self-hosted via @fontsource-variable (imported in global.css) -->
-    <script is:inline>
+    <!-- The game keeps its own look, so a named site theme only sets light or dark here. -->
+    <script is:inline define:vars={{ THEME_BASES }}>
       function getStoredTheme() {
         var stored = localStorage.getItem('theme');
-        return stored === 'dark' || stored === 'light' ? stored : null;
+        return stored && THEME_BASES[stored] ? THEME_BASES[stored] : null;
       }
       var storedTheme = getStoredTheme();
       var darkMediaQuery = window.matchMedia('(prefers-color-scheme: dark)');

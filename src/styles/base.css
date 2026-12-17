@@ -12,7 +12,7 @@
   }
 
   body {
-    font-family: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-sans);
     font-size: var(--text-normal);
     line-height: 1.6;
     color: rgb(var(--color-text-primary));
@@ -37,7 +37,7 @@
   h4,
   h5,
   h6 {
-    font-family: 'Fraunces Variable', 'Fraunces', ui-serif, Georgia, serif;
+    font-family: var(--font-serif);
     line-height: 1.2;
   }
 

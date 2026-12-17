@@ -90,6 +90,15 @@
     --link-color: #0066cc;
     --hr-color: #666666;
 
+    /* The footer is always a dark band. Themes in themes.css may retint it. */
+    --footer-bg: 35, 30, 28;
+    --footer-bg-raised: 45, 38, 34;
+    --footer-fg: 255, 250, 240;
+    --footer-muted: 209, 213, 219;
+    --footer-placeholder: 156, 163, 175;
+    --footer-border: 85, 75, 70;
+    --footer-accent: var(--hero-dark);
+
     --layout-max-width: 87.5rem;
 
     /* Neutral grays used by cards, chips, pills, and muted text. Each token

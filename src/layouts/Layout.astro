@@ -8,6 +8,7 @@ import '../styles/global.css';
 // Same files global.css pulls in, so Vite emits one hashed URL for both
 import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import frauncesLatin from '@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2?url';
+import { THEME_BASES } from '../data/themes';
 
 interface Props {
         title: string;
@@ -122,7 +123,7 @@ const containerPadding = pageWrapper.padding ?? 'none';
 
 		<!-- Theme + background palette script (merged to avoid FOUC and a second
 		     render-blocking request; runs synchronously before <body> paints) -->
-                <script is:inline>
+                <script is:inline define:vars={{ THEME_BASES }}>
                         var LIGHT_COLORS = [
                                 '209, 237, 252', '229, 236, 248', '244, 222, 245', '252, 209, 244',
                                 '252, 218, 229', '254, 218, 184', '252, 245, 184', '232, 242, 204',
@@ -157,30 +158,66 @@ const containerPadding = pageWrapper.padding ?? 'none';
                                 document.documentElement.style.setProperty('--color-bg-2', palette[i2]);
                         }
 
-                        function applyTheme(isDark) {
-                                document.documentElement.classList.toggle('dark', isDark);
-                                applyBackgroundPalette(isDark);
+                        // Themes: 'light' and 'dark' are the base pair; every other id in
+                        // src/data/themes.ts rides on one of them (THEME_BASES) and adds
+                        // data-theme for the token overrides in src/styles/themes.css.
+                        function applyTheme(id) {
+                                var base = THEME_BASES[id] || 'light';
+                                var isDark = base === 'dark';
+                                var root = document.documentElement;
+                                root.classList.toggle('dark', isDark);
+                                if (id === 'light' || id === 'dark') {
+                                        root.removeAttribute('data-theme');
+                                        applyBackgroundPalette(isDark);
+                                } else {
+                                        root.setAttribute('data-theme', id);
+                                        root.style.removeProperty('--color-bg-1');
+                                        root.style.removeProperty('--color-bg-2');
+                                }
+                                root.style.colorScheme = base;
                         }
 
                         function getStoredTheme() {
-                                var stored = localStorage.getItem('theme');
-                                return stored === 'dark' || stored === 'light' ? stored : null;
+                                try {
+                                        var stored = localStorage.getItem('theme');
+                                        return stored && THEME_BASES[stored] ? stored : null;
+                                } catch (e) {
+                                        return null;
+                                }
                         }
 
                         var darkMediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-                        var storedTheme = getStoredTheme();
-                        applyTheme(storedTheme ? storedTheme === 'dark' : darkMediaQuery.matches);
+                        function systemTheme() {
+                                return darkMediaQuery.matches ? 'dark' : 'light';
+                        }
 
-                        darkMediaQuery.addEventListener('change', function (event) {
+                        applyTheme(getStoredTheme() || systemTheme());
+
+                        darkMediaQuery.addEventListener('change', function () {
                                 if (!getStoredTheme()) {
-                                        applyTheme(event.matches);
+                                        applyTheme(systemTheme());
+                                        document.dispatchEvent(new CustomEvent('site-theme-change'));
                                 }
                         });
 
+                        /** The active theme id, or null when following the system. */
+                        window.getSiteTheme = getStoredTheme;
+
+                        /** Set a theme by id; pass null to follow the system again. */
+                        window.setSiteTheme = function (id) {
+                                try {
+                                        if (id && THEME_BASES[id]) localStorage.setItem('theme', id);
+                                        else localStorage.removeItem('theme');
+                                } catch (e) {
+                                        /* storage blocked: the theme still applies for this page */
+                                }
+                                applyTheme(id && THEME_BASES[id] ? id : systemTheme());
+                                document.dispatchEvent(new CustomEvent('site-theme-change'));
+                        };
+
                         window.toggleSiteTheme = function () {
                                 var isDark = !document.documentElement.classList.contains('dark');
-                                localStorage.setItem('theme', isDark ? 'dark' : 'light');
-                                applyTheme(isDark);
+                                window.setSiteTheme(isDark ? 'dark' : 'light');
                                 return isDark;
                         };
 

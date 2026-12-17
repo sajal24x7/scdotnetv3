@@ -1,0 +1,369 @@
+---
+// Theme picker: the header's theme button opens a small menu of the themes in
+// src/data/themes.ts. Choosing one sweeps it across the page in a circle from
+// the pointer (View Transitions), falling back to an instant switch.
+import { SITE_THEMES } from '../../data/themes';
+---
+
+<div class="theme-picker">
+    <button
+        type="button"
+        id="theme-toggle"
+        popovertarget="theme-menu"
+        aria-label="Choose a colour theme"
+        aria-haspopup="true"
+        aria-expanded="false"
+        class="theme-toggle-btn"
+    >
+        <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <path class="theme-toggle-fill" d="M12 3a9 9 0 0 1 0 18z"></path>
+        </svg>
+    </button>
+
+    <div id="theme-menu" popover class="theme-menu" role="dialog" aria-labelledby="theme-menu-title">
+        <p id="theme-menu-title" class="theme-menu-title">Themes</p>
+        <ul class="theme-options" role="list">
+            {SITE_THEMES.map((theme) => (
+                <li>
+                    <button
+                        type="button"
+                        class="theme-option"
+                        data-theme-id={theme.id}
+                        aria-pressed="false"
+                    >
+                        <span
+                            class="theme-swatch"
+                            aria-hidden="true"
+                            style={{
+                                '--sw-bg': theme.swatch.bg,
+                                '--sw-fg': theme.swatch.fg,
+                                '--sw-accent': theme.swatch.accent,
+                            }}
+                        >
+                            <span class="theme-swatch-line"></span>
+                            <span class="theme-swatch-line theme-swatch-line--short"></span>
+                            <span class="theme-swatch-dot"></span>
+                        </span>
+                        <span class="theme-option-text">
+                            <span class="theme-option-name">{theme.label}</span>
+                            <span class="theme-option-tagline">{theme.tagline}</span>
+                        </span>
+                    </button>
+                </li>
+            ))}
+        </ul>
+        <div class="theme-menu-actions">
+            <button type="button" class="theme-action" data-theme-action="system" aria-pressed="false">
+                Match system
+            </button>
+            <button type="button" class="theme-action" data-theme-action="surprise">
+                Surprise me
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    type SiteThemeWindow = Window & {
+        getSiteTheme?: () => string | null;
+        setSiteTheme?: (id: string | null) => void;
+    };
+
+    const win = window as SiteThemeWindow;
+    const root = document.documentElement;
+    const button = document.getElementById('theme-toggle');
+    const menu = document.getElementById('theme-menu');
+
+    if (button && menu && win.setSiteTheme) {
+        const options = Array.from(menu.querySelectorAll<HTMLButtonElement>('[data-theme-id]'));
+        const systemButton = menu.querySelector<HTMLButtonElement>('[data-theme-action="system"]');
+        const surpriseButton = menu.querySelector<HTMLButtonElement>('[data-theme-action="surprise"]');
+
+        const syncState = () => {
+            const stored = win.getSiteTheme?.() ?? null;
+            const active = stored ?? (root.classList.contains('dark') ? 'dark' : 'light');
+            for (const option of options) {
+                option.setAttribute('aria-pressed', String(option.dataset.themeId === active));
+            }
+            systemButton?.setAttribute('aria-pressed', String(stored === null));
+        };
+
+        // Keep the menu under the button, flush with its right edge but on screen.
+        const place = () => {
+            const rect = button.getBoundingClientRect();
+            const width = menu.offsetWidth;
+            const left = Math.max(8, Math.min(rect.right - width, window.innerWidth - width - 8));
+            menu.style.top = `${rect.bottom + 10}px`;
+            menu.style.left = `${left}px`;
+        };
+
+        menu.addEventListener('toggle', (event) => {
+            const open = (event as ToggleEvent).newState === 'open';
+            button.setAttribute('aria-expanded', String(open));
+            if (open) {
+                syncState();
+                place();
+                menu.querySelector<HTMLButtonElement>('[aria-pressed="true"]')?.focus();
+            }
+        });
+        window.addEventListener('resize', () => {
+            if (menu.matches(':popover-open')) place();
+        });
+
+        // Sweep the new theme in as a circle growing from (x, y).
+        const switchTo = (id: string | null, x: number, y: number) => {
+            menu.hidePopover();
+            const apply = () => win.setSiteTheme?.(id);
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!document.startViewTransition || reduceMotion) {
+                apply();
+                return;
+            }
+            root.classList.add('theme-transition');
+            const transition = document.startViewTransition(apply);
+            transition.ready
+                .then(() => {
+                    const radius = Math.hypot(
+                        Math.max(x, window.innerWidth - x),
+                        Math.max(y, window.innerHeight - y)
+                    );
+                    root.animate(
+                        {
+                            clipPath: [
+                                `circle(0px at ${x}px ${y}px)`,
+                                `circle(${radius}px at ${x}px ${y}px)`,
+                            ],
+                        },
+                        {
+                            duration: 700,
+                            easing: 'cubic-bezier(0.65, 0, 0.35, 1)',
+                            pseudoElement: '::view-transition-new(root)',
+                        }
+                    );
+                })
+                .catch(() => {});
+            transition.finished.finally(() => root.classList.remove('theme-transition'));
+        };
+
+        // Keyboard clicks report (0, 0): start the sweep from the theme button instead.
+        const originOf = (event: MouseEvent) => {
+            if (event.clientX || event.clientY) return [event.clientX, event.clientY] as const;
+            const rect = button.getBoundingClientRect();
+            return [rect.left + rect.width / 2, rect.top + rect.height / 2] as const;
+        };
+
+        for (const option of options) {
+            option.addEventListener('click', (event) => {
+                const [x, y] = originOf(event);
+                switchTo(option.dataset.themeId ?? null, x, y);
+            });
+        }
+
+        systemButton?.addEventListener('click', (event) => {
+            const [x, y] = originOf(event);
+            switchTo(null, x, y);
+        });
+
+        surpriseButton?.addEventListener('click', (event) => {
+            const current = win.getSiteTheme?.() ?? (root.classList.contains('dark') ? 'dark' : 'light');
+            const pool = options.map((option) => option.dataset.themeId!).filter((id) => id !== current);
+            const [x, y] = originOf(event);
+            switchTo(pool[Math.floor(Math.random() * pool.length)], x, y);
+        });
+
+        document.addEventListener('site-theme-change', syncState);
+        syncState();
+    }
+</script>
+
+<style>
+    .theme-toggle-btn {
+        display: flex;
+        align-items: center;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        color: var(--gray-text-body);
+        transition: transform 0.2s ease;
+    }
+
+    .theme-toggle-btn:hover {
+        transform: scale(1.1) rotate(-12deg);
+    }
+
+    .theme-toggle-fill {
+        fill: rgb(var(--color-accent));
+        transition: fill 0.3s ease;
+    }
+
+    .theme-menu {
+        position: fixed;
+        inset: auto;
+        margin: 0;
+        width: min(21rem, calc(100vw - 1rem));
+        max-height: calc(100vh - 5rem);
+        overflow-y: auto;
+        padding: 0.75rem;
+        border: 1px solid rgb(var(--color-border));
+        border-radius: 0.75rem;
+        background: rgb(var(--color-bg));
+        color: rgb(var(--color-text-primary));
+        box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.35);
+        font-family: var(--font-sans);
+        text-shadow: none;
+    }
+
+    .theme-menu:popover-open {
+        animation: theme-menu-in 0.16s ease-out;
+    }
+
+    .theme-menu-title {
+        margin: 0 0 0.5rem 0.25rem;
+        font-size: var(--text-xs);
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: rgb(var(--color-text-secondary));
+    }
+
+    .theme-options {
+        display: grid;
+        gap: 0.25rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .theme-option {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        width: 100%;
+        padding: 0.45rem 0.5rem;
+        border: 1px solid transparent;
+        border-radius: 0.5rem;
+        background: none;
+        color: inherit;
+        text-align: left;
+        cursor: pointer;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .theme-option:hover,
+    .theme-option:focus-visible {
+        background: rgb(var(--color-bg-secondary));
+    }
+
+    .theme-option:focus-visible,
+    .theme-action:focus-visible {
+        outline: 2px solid rgb(var(--color-accent));
+        outline-offset: 1px;
+    }
+
+    .theme-option[aria-pressed='true'] {
+        border-color: rgb(var(--color-accent));
+    }
+
+    /* A tiny page: two lines of "text" and an accent dot on the theme's paper. */
+    .theme-swatch {
+        position: relative;
+        flex-shrink: 0;
+        width: 3rem;
+        height: 2.25rem;
+        border-radius: 0.375rem;
+        background: var(--sw-bg);
+        box-shadow: inset 0 0 0 1px rgba(127, 127, 127, 0.3);
+        overflow: hidden;
+    }
+
+    .theme-swatch-line {
+        position: absolute;
+        left: 0.4rem;
+        top: 0.55rem;
+        width: 1.7rem;
+        height: 0.22rem;
+        border-radius: 1px;
+        background: var(--sw-fg);
+        opacity: 0.85;
+    }
+
+    .theme-swatch-line--short {
+        top: 1.05rem;
+        width: 1.1rem;
+        opacity: 0.5;
+    }
+
+    .theme-swatch-dot {
+        position: absolute;
+        right: 0.35rem;
+        bottom: 0.35rem;
+        width: 0.6rem;
+        height: 0.6rem;
+        border-radius: 50%;
+        background: var(--sw-accent);
+        box-shadow: 0 0 6px var(--sw-accent);
+    }
+
+    .theme-option-text {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .theme-option-name {
+        font-family: var(--font-serif);
+        font-size: var(--text-small);
+        font-weight: 600;
+        line-height: 1.25;
+    }
+
+    .theme-option-tagline {
+        font-size: var(--text-xs);
+        line-height: 1.35;
+        color: rgb(var(--color-text-secondary));
+    }
+
+    .theme-menu-actions {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 0.6rem;
+        padding-top: 0.6rem;
+        border-top: 1px solid rgb(var(--color-border));
+    }
+
+    .theme-action {
+        flex: 1;
+        padding: 0.4rem 0.5rem;
+        border: 1px solid rgb(var(--color-border));
+        border-radius: 999px;
+        background: none;
+        color: inherit;
+        font-size: var(--text-xs);
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .theme-action:hover {
+        border-color: rgb(var(--color-accent));
+    }
+
+    .theme-action[aria-pressed='true'] {
+        background: rgb(var(--color-accent-strong));
+        border-color: rgb(var(--color-accent-strong));
+        color: rgb(var(--color-on-accent));
+    }
+
+    @keyframes theme-menu-in {
+        from {
+            opacity: 0;
+            transform: translateY(-4px) scale(0.98);
+        }
+        to {
+            opacity: 1;
+            transform: none;
+        }
+    }
+</style>

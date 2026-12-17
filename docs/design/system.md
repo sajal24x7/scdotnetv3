@@ -11,8 +11,17 @@ The site’s visual language is codified in `src/styles/global.css` and a handfu
 
 - The site's signature colour lives in one block at the top of `:root` in `src/styles/tokens.css`: `--hero-light-*` for light mode (violet) and `--hero-dark-*` for dark mode (neon yellow). Each theme sets a main colour, a hover shade, a `strong` shade for button backgrounds, the `on` text colour for those buttons, and the link-highlight opacity.
 - Everything else derives from it: `--color-accent*`, `--color-on-accent`, `--link-highlight*`, and `--tag-color-rgb` / `--tag-hover-rgb`. Tailwind exposes them as `text-accent`, `bg-accentStrong`, `text-onAccent`, etc.
-- Never hard-code an accent hex in a component. Use `rgb(var(--color-accent))`, or for a button, `--color-accent-strong` with `--color-on-accent` (never `#fff`, since dark-mode text on the yellow is dark). The footer is always a dark band, so it uses `--hero-dark` directly.
+- Never hard-code an accent hex in a component. Use `rgb(var(--color-accent))`, or for a button, `--color-accent-strong` with `--color-on-accent` (never `#fff`, since dark-mode text on the yellow is dark). The footer is always a dark band, styled with the `--footer-*` tokens (its accent defaults to `--hero-dark`).
 - Two static files outside the Astro build repeat the values and must be kept in sync by hand: `public/write/index.html` and `public/rss-style.xsl` (dark mode only).
+
+### Named themes
+
+- Besides the light/dark pair, readers can pick a named theme from the header's theme button: **Washi** (haiku), **Library** (bookshelf), **Aurora** (Nordletter), **Marquee** (filmshelf) and **Phosphor** (gameshelf). The choice is stored in `localStorage.theme`; "Match system" clears it.
+- `src/data/themes.ts` is the registry: id, label, tagline, picker swatch, and the `base` (`light` or `dark`) the theme rides on. The inline script in `Layout.astro` sets `.dark` from the base and `data-theme="<id>"` on `<html>`, so every `dark:` utility keeps working.
+- `src/styles/themes.css` holds one `html[data-theme='<id>']` block per theme. It retargets the colour tokens, the `--gray-*` / `--chip-*` / `--pill-*` tokens, the `--footer-*` tokens and Tailwind's `--color-gray-*` scale (so `text-gray-*` utilities pick up the theme's hue), then draws a backdrop on `body` and optional fixed `body::before` / `body::after` layers (always `pointer-events: none`). Phosphor also swaps `--font-sans` and `--font-serif` for the mono stack, which is why base styles read fonts from the tokens.
+- To add a theme: add an entry to `SITE_THEMES`, add its block to `themes.css`, and add its id to the light or dark list in `public/write/index.html`. Check contrast of text and accent against the theme background.
+- `src/components/navigation/ThemePicker.astro` renders the picker as a native popover. Switching sweeps the new theme in as a circle from the pointer using the View Transitions API, and switches instantly when that API is missing or reduced motion is on. All backdrop animations stop under `prefers-reduced-motion`.
+- The 29 card game and `/write` keep their own look; a named theme only sets light or dark there.
 
 ## Typography
 
