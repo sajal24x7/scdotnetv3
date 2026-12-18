@@ -2668,6 +2668,7 @@
       "til/202612061614 How to create a persistent volume.md",
       "til/202612061615 How to create and use a PVC in Kubernetes.md",
       "til/202612072205 Storage Classes in Kubernetes.md",
+      "til/202612171859 How do multi-turn conversations happen in Chatbots.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -6970,6 +6971,16 @@
       "category": "til",
       "created": "2025-03-06T13:04:00.000Z",
       "snippet": "Related to VMware Logs"
+    }
+  ],
+  "now/claude-certified-architect": [
+    {
+      "slug": "/til/how-do-multi-turn-conversations-happen-in-chatbots/",
+      "title": "How Do Multi-turn Conversations Happen in Chatbots",
+      "description": "Simulating multi-turn conversations in chatbots with simple python scripts",
+      "category": "til",
+      "created": "2026-12-17T16:59:00.000Z",
+      "snippet": "I knew about it, in abstract, but today, while doing the lessons as part of my CCAF prep, I found this out."
     }
   ],
   "til/how-to-build-container-images": [
