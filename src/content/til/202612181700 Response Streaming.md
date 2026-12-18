@@ -1,11 +1,17 @@
 ---
-title: "Response Streaming"
-slug: "response-streaming"
-created: 2026-12-18T17:00:00+02:00
-updated: 2026-12-18T17:38:06+02:00
+title: Response Streaming
+slug: response-streaming
+created: 2026-12-18T15:00:00.000Z
+updated: 2026-12-18T15:38:06.000Z
 category: til
-tags: ["ai", "llms"]
+tags:
+  - ai
+  - llms
 description: How response streaming works
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117809541558479737'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n4xycyteqb2w'
+  - 'https://www.threads.com/@sajal24x7/post/DhGxKllGwjT'
 ---
 This allows us to stream the model's response, instead of sending it back in one go. This solves the problem of the user looking at a empty chat box waiting for the model to respond.
 
