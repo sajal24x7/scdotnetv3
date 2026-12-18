@@ -1,16 +1,15 @@
 ---
-aliases:
-  - Response Streaming
-tags:
-  - ai
-  - llms
-category: til
+title: "Response Streaming"
+slug: "response-streaming"
+created: 2026-12-18T17:00:00+02:00
 updated: 2026-12-18T17:38:06+02:00
+category: til
+tags: ["ai", "llms"]
 description: How response streaming works
 ---
 This allows us to stream the model's response, instead of sending it back in one go. This solves the problem of the user looking at a empty chat box waiting for the model to respond.
 
-To do this in python, compared to the earlier [[202612171859 How do multi-turn conversations happen in Chatbots|chat]] option, we add a `stream=True` option in the function. 
+To do this in python, compared to the earlier [chat](/til/how-do-multi-turn-conversations-happen-in-chatbots) option, we add a `stream=True` option in the function. 
 
 So,
 
