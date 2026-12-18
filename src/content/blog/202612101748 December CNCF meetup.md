@@ -1,10 +1,10 @@
 ---
-aliases:
-tags:
-  - cncf
-  - meetup
-category: blog
+title: "December CNCF Meetup"
+slug: "december-cncf-meetup"
+created: 2026-12-10T17:48:00+02:00
 updated: 2026-12-16T18:23:04+02:00
+category: blog
+tags: ["cncf", "meetup"]
 description: The December edition of the CNCF meetup hosted by AlphaSense
 ---
 I went to AlphaSense office instead of the place this was supposed to be at. Not my fault. The location in the calendar for this event showed as their office, not this place. Thankfully the actual venue was a short walk away.
