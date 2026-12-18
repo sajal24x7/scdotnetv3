@@ -1630,6 +1630,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/telegenic-2026-12-17",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-17"
+		},
+		"weasel-word": {
+			"word": "weasel word",
+			"pos": "other",
+			"gloss": " noun Weasel word is a disapproving term for a word that is used to avoid being clear or direct.",
+			"pronunciation": "WEE-zul-WERD",
+			"example": "\"Reorganization\" is just a weasel word that the company is using to say that jobs are being eliminated.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/weasel-word-2026-12-18",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-18"
 		}
 	}
 }
