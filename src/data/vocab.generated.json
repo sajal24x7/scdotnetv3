@@ -1640,6 +1640,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/weasel-word-2026-12-18",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-18"
+		},
+		"contiguous": {
+			"word": "contiguous",
+			"pos": "other",
+			"gloss": " adjective Contiguous is a formal word used to describe things that touch each other or are immediately next to each other in time or sequence.",
+			"pronunciation": "kun-TIG-yuh-wus",
+			"example": "Studying abroad in France made it much cheaper for us to travel to contiguous countries.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-19"
 		}
 	}
 }
