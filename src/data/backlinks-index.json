@@ -385,6 +385,7 @@
       "blog/202610201626 CNCF October Edition.md",
       "blog/202611181717 Vibe coding November Meetup.md",
       "blog/202611251616 Platform and Infrastructure Community Meetup November.md",
+      "blog/202612101748 December CNCF meetup.md",
       "blog/202612161742 Vibe Coding Finland December Meetup.md",
       "bookshelf/201301081514 The Da Vinci Code.md",
       "bookshelf/201301081514 The Ultimate Hitchhikers Guide to the Galaxy.md",
@@ -2669,6 +2670,7 @@
       "til/202612061615 How to create and use a PVC in Kubernetes.md",
       "til/202612072205 Storage Classes in Kubernetes.md",
       "til/202612171859 How do multi-turn conversations happen in Chatbots.md",
+      "til/202612181700 Response Streaming.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -7497,6 +7499,16 @@
       "category": "now",
       "created": "2025-10-21T08:53:27.000Z",
       "snippet": "The quick python book"
+    }
+  ],
+  "til/how-do-multi-turn-conversations-happen-in-chatbots": [
+    {
+      "slug": "/til/response-streaming/",
+      "title": "Response Streaming",
+      "description": "How response streaming works",
+      "category": "til",
+      "created": "2026-12-18T15:00:00.000Z",
+      "snippet": "To do this in python, compared to the earlier chat option, we add a stream=True option in the function."
     }
   ],
   "til/sector-and-allocation-units": [
