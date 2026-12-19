@@ -1,11 +1,17 @@
 ---
-title: "How to Do Prompt Evaluations"
-slug: "how-to-do-prompt-evaluations"
-created: 2026-12-19T17:50:00+02:00
-updated: 2026-12-19T18:34:28+02:00
+title: How to Do Prompt Evaluations
+slug: how-to-do-prompt-evaluations
+created: 2026-12-19T15:50:00.000Z
+updated: 2026-12-19T16:34:28.000Z
 category: til
-tags: ["ai", "anthropic"]
+tags:
+  - ai
+  - anthropic
 description: Prompt evaluations or model evaluations
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117814038785410723'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n4zya3wh3t2v'
+  - 'https://www.threads.com/@sajal24x7/post/DhI0DWloH6o'
 ---
 Typically, 
 
