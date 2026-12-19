@@ -1,13 +1,22 @@
 ---
-title: "An Unusual Walk"
-slug: "an-unusual-walk"
-created: 2026-12-17T18:57:00+02:00
-updated: 2026-12-19T19:45:26+02:00
+title: An Unusual Walk
+slug: an-unusual-walk
+created: 2026-12-17T16:57:00.000Z
+updated: 2026-12-19T17:45:26.000Z
 category: nordletter
-tags: ["winter", "snow", "helsinki", "finland", "dogs"]
+tags:
+  - winter
+  - snow
+  - helsinki
+  - finland
+  - dogs
 description: The three stages of snow in Helsinki and helping a woman find her dog
 edition: 136
-image: "https://storage.sajalchoudhary.net/images/2026/12/nl136-02.jpeg"
+image: 'https://storage.sajalchoudhary.net/images/2026/12/nl136-02.jpeg'
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117815038631687972'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n52ggrmk3a2e'
+  - 'https://www.threads.com/@sajal24x7/post/DhJRJpblBHU'
 ---
 Hello from my home in Helsinki! This is NordLetter #136, a weekly newsletter on living and walking in Finland.
 
