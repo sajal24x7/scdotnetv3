@@ -1650,6 +1650,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-19"
+		},
+		"repartee": {
+			"word": "repartee",
+			"pos": "other",
+			"gloss": " noun Repartee can refer to either a conversation in which clever statements and replies are made quickly or a single quick and witty reply. It can also refer to one’s cleverness and wit in conversation, as in “an aunt widely known for her repartee at family gatherings.”",
+			"pronunciation": "rep-er-TEE",
+			"example": "The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-20"
 		}
 	}
 }
