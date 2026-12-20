@@ -1893,6 +1893,7 @@
       "nordletter/202611281436 What happens after Part III.md",
       "nordletter/202612051247 Do the bare minimum.md",
       "nordletter/202612121606 More Stars Than the Sky Had.md",
+      "nordletter/202612171857 An Unusual Walk.md",
       "now/202508312122 Building scdotnetv3 on Astro.md",
       "now/202508312123 Yoga.md",
       "now/202508312124 Raise Savya.md",
@@ -2671,6 +2672,9 @@
       "til/202612072205 Storage Classes in Kubernetes.md",
       "til/202612171859 How do multi-turn conversations happen in Chatbots.md",
       "til/202612181700 Response Streaming.md",
+      "til/202612191750 How to do prompt evaluations.md",
+      "til/202612191829 How to create an eval dataset.md",
+      "til/202612191858 How to write good prompts for LLMs.md",
       "tvshelf/201901071200 Luther S2.md",
       "tvshelf/201901071201 Luther S1.md",
       "tvshelf/201901281200 Bodyguard S1.md",
@@ -2872,7 +2876,8 @@
       "tvshelf/202610301414 The Rookie S6.md",
       "tvshelf/202611121555 The Mentalist S1.md",
       "tvshelf/202611261716 The Mentalist S2.md",
-      "tvshelf/202612041755 Panchayat S5.md"
+      "tvshelf/202612041755 Panchayat S5.md",
+      "tvshelf/202612191739 The Mentalist S3.md"
     ]
   },
   "til/windows-delete-shadow-copies": [
@@ -7172,6 +7177,16 @@
       "snippet": "To create a service account:"
     }
   ],
+  "til/how-to-do-prompt-evaluations": [
+    {
+      "slug": "/til/how-to-create-an-eval-dataset/",
+      "title": "How to Create an Eval Dataset",
+      "description": "How to create evaluation datasets",
+      "category": "til",
+      "created": "2026-12-19T16:29:00.000Z",
+      "snippet": "Related to prompt evals, one approach to generate the eval dataset could be to ask the model to create a dataset which includes the following:"
+    }
+  ],
   "til/persistent-volume-claims-in-kubernetes": [
     {
       "slug": "/til/storage-classes-in-kubernetes/",
@@ -8869,6 +8884,26 @@
       "category": "micro",
       "created": "2026-09-30T09:27:00.000Z",
       "snippet": "I feel overwhelmed by the amount of stuff that I need to read. It was the same reason why I tried current. I did not like the fact that it took the control away from me, but I liked the concept of it."
+    }
+  ],
+  "nordletter/more-stars-than-the-sky-had": [
+    {
+      "slug": "/nordletter/an-unusual-walk/",
+      "title": "An Unusual Walk",
+      "description": "The three stages of snow in Helsinki and helping a woman find her dog",
+      "category": "nordletter",
+      "created": "2026-12-17T16:57:00.000Z",
+      "snippet": "On Monday and for a good part of Tuesday, it snowed a lot in Helsinki. This of course meant that we had plenty of opportunity to walk around in the snow, take pictures, write haikus."
+    }
+  ],
+  "bookshelf/the-agi-chronicles": [
+    {
+      "slug": "/nordletter/an-unusual-walk/",
+      "title": "An Unusual Walk",
+      "description": "The three stages of snow in Helsinki and helping a woman find her dog",
+      "category": "nordletter",
+      "created": "2026-12-17T16:57:00.000Z",
+      "snippet": "I was listening to The AGI Chronicles on my AirPods as I continued walking along the snowy path. It was here that a woman came out from around the trees and started speaking to me in Finnish. I heard valkoinen (white), koira (dog)."
     }
   ],
   "nordletter/nl132-gta-week": [
