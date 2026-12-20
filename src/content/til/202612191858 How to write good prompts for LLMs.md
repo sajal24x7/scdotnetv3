@@ -12,6 +12,7 @@ description: How to write good prompts for LLMs
 syndicationUrls:
   - 'https://mastodon.social/@sajal24x7/117815039454462161'
   - 'https://bsky.app/profile/sajalchoudhary.net/post/3n52gh5gcwy2e'
+  - 'https://www.threads.com/@sajal24x7/post/DhKF6DYDnVq'
 ---
 Not sure how much of this is valid now, these things change with new model releases. However, I feel these are good human defaults.
 
