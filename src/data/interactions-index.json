@@ -2493,7 +2493,7 @@
         "name": "Instagram"
       },
       "url": "https://www.instagram.com/p/DfXjvh6GpG0/",
-      "count": 8,
+      "count": 9,
       "status": "approved"
     },
     {
@@ -2530,6 +2530,90 @@
         "avatar": "https://files.mastodon.social/cache/accounts/avatars/112/733/088/504/910/345/original/d1b83ffb461345a9.jpg"
       },
       "url": "https://mastodon.sdf.org/@SJAsh_03",
+      "status": "approved"
+    }
+  ],
+  "photo/202611222203": [
+    {
+      "id": "instagram:like-count:DgEOTElCXIh",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/DgEOTElCXIh/",
+      "count": 50,
+      "status": "approved"
+    },
+    {
+      "id": "mastodon:like:117663202922738616:110644120981076059",
+      "type": "like",
+      "platform": "mastodon",
+      "author": {
+        "name": "karvajalkamato",
+        "url": "https://mastodon.social/@karvajalkamato",
+        "avatar": "https://storage.sajalchoudhary.net/avatars/d9acf6ac578103d5f6f979eeb6f4f661.jpg"
+      },
+      "url": "https://mastodon.social/@karvajalkamato",
+      "status": "approved"
+    },
+    {
+      "id": "mastodon:like:117663202922738616:113901350763375860",
+      "type": "like",
+      "platform": "mastodon",
+      "author": {
+        "name": "Rev. Nathan",
+        "url": "https://queer.cool/@revndm",
+        "avatar": "https://files.mastodon.social/cache/accounts/avatars/113/901/350/763/375/860/original/da338783ccc03c86.jpeg"
+      },
+      "url": "https://queer.cool/@revndm",
+      "status": "approved"
+    },
+    {
+      "id": "threads:like-count:DgEOOH5CVoO",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DgEOOH5CVoO",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
+  "photo/202611230820": [
+    {
+      "id": "instagram:like-count:DgFYaVZoNXK",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/DgFYaVZoNXK/",
+      "count": 11,
+      "status": "approved"
+    },
+    {
+      "id": "mastodon:like:117665753561805303:110644120981076059",
+      "type": "like",
+      "platform": "mastodon",
+      "author": {
+        "name": "karvajalkamato",
+        "url": "https://mastodon.social/@karvajalkamato",
+        "avatar": "https://storage.sajalchoudhary.net/avatars/d9acf6ac578103d5f6f979eeb6f4f661.jpg"
+      },
+      "url": "https://mastodon.social/@karvajalkamato",
+      "status": "approved"
+    },
+    {
+      "id": "threads:like-count:DgFYY2RoApP",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DgFYY2RoApP",
+      "count": 7,
       "status": "approved"
     }
   ],
