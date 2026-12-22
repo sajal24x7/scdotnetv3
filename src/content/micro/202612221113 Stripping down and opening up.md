@@ -1,10 +1,16 @@
 ---
-title: "Stripping Down and Opening up"
-slug: "stripping-down-and-opening-up"
-created: 2026-12-22T11:13:00+02:00
-updated: 2026-12-22T11:14:15+02:00
+title: Stripping Down and Opening up
+slug: stripping-down-and-opening-up
+created: 2026-12-22T09:13:00.000Z
+updated: 2026-12-22T09:14:15.000Z
 category: micro
-tags: ["finland", "helsinki"]
+tags:
+  - finland
+  - helsinki
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117830960847172193'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n5bipf7eqn2w'
+  - 'https://www.threads.com/@sajal24x7/post/DhQgjLHFU_b'
 ---
 [Stripping down and opening up: The bare necessities of saving a village daycare by YLE](https://yle.fi/a/74-20263173?origin=rss)
 

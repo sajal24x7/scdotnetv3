@@ -1,10 +1,16 @@
 ---
-title: "Keep Your Identity Small"
-slug: "keep-your-identity-small"
-created: 2026-12-19T07:42:00+02:00
-updated: 2026-12-19T07:42:51+02:00
+title: Keep Your Identity Small
+slug: keep-your-identity-small
+created: 2026-12-19T05:42:00.000Z
+updated: 2026-12-19T05:42:51.000Z
 category: micro
-tags: ["paul-graham", "identity"]
+tags:
+  - paul-graham
+  - identity
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117830960125172617'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n5biozmshu2k'
+  - 'https://www.threads.com/@sajal24x7/post/DhQghu_FU9W'
 ---
 [Keep Your Identity Small by PG](https://www.paulgraham.com/identity.html)
 

@@ -155,6 +155,11 @@
     "checkedAt": "2026-11-05T17:22:57.581Z",
     "endpoint": null
   },
+  "https://sajalchoudhary.net/micro/frontier-december-model-generations-complete/\u0000https://simonwillison.net/2026/Dec/21/claude-5-6/": {
+    "checkedAt": "2026-12-22T16:43:30.305Z",
+    "endpoint": "https://webmention.io/simonwillison.net/webmention",
+    "status": 201
+  },
   "https://sajalchoudhary.net/micro/gemini-transcription-models-are-built-right-into-the-app/\u0000https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
     "checkedAt": "2026-12-11T05:49:37.095Z",
     "endpoint": null
@@ -205,6 +210,10 @@
   },
   "https://sajalchoudhary.net/micro/ios27-will-release-on-14-sep/\u0000https://www.macrumors.com/2026/09/09/apple-announces-ios-27-release-date/": {
     "checkedAt": "2026-09-09T20:55:09.155Z",
+    "endpoint": null
+  },
+  "https://sajalchoudhary.net/micro/keep-your-identity-small/\u0000https://www.paulgraham.com/identity.html": {
+    "checkedAt": "2026-12-22T16:43:29.223Z",
     "endpoint": null
   },
   "https://sajalchoudhary.net/micro/mark-item-as-read-when-you-scroll-past-it/\u0000http://netnewswire.micro.blog/2026/12/06/netnewswire-beta-with-markreadwhenscrolledpast.html": {
@@ -286,6 +295,10 @@
   },
   "https://sajalchoudhary.net/micro/rss-is-the-best-distribution-channel/\u0000https://intrepidkarthi.com/writing/rss-in-2026-best-channel-nobody-uses/?utm_source=cassidoo&": {
     "checkedAt": "2026-07-27T10:08:12.959Z",
+    "endpoint": null
+  },
+  "https://sajalchoudhary.net/micro/stripping-down-and-opening-up/\u0000https://yle.fi/a/74-20263173?origin=rss": {
+    "checkedAt": "2026-12-22T16:43:29.694Z",
     "endpoint": null
   },
   "https://sajalchoudhary.net/micro/the-challenge-to-american-ai-companies-by-chinese-open-ai-systems/\u0000https://www.theverge.com/ai-artificial-intelligence/971444/how-chinese-open-weight-ai-models-impact-us-companies": {
