@@ -1,10 +1,10 @@
 ---
-aliases:
-tags:
-  - paul-graham
-  - identity
-category: micro
+title: "Keep Your Identity Small"
+slug: "keep-your-identity-small"
+created: 2026-12-19T07:42:00+02:00
 updated: 2026-12-19T07:42:51+02:00
+category: micro
+tags: ["paul-graham", "identity"]
 ---
 [Keep Your Identity Small by PG](https://www.paulgraham.com/identity.html)
 
