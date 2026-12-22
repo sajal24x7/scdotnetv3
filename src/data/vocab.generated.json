@@ -1670,6 +1670,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-21"
+		},
+		"harbinger": {
+			"word": "harbinger",
+			"pos": "other",
+			"gloss": " noun A harbinger is something that foreshadows, or gives an early indication of, something that will happen in the future.",
+			"pronunciation": "HAHR-bun-jer",
+			"example": "The perfect end-of-year weather felt like a harbinger of great things to come in the new year.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-22"
 		}
 	}
 }
