@@ -1,11 +1,10 @@
 ---
-aliases:
-tags:
-  - anthropic
-  - openai
-  - google
+title: "Frontier December Model Generations Complete"
+slug: "frontier-december-model-generations-complete"
+created: 2026-12-22T12:00:00+02:00
+updated: 2026-12-22T12:01:00+02:00
 category: micro
-updated: 2026-12-22T12:01:00
+tags: ["anthropic", "openai", "google"]
 ---
 [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you by Simon Willison](https://simonwillison.net/2026/Dec/21/claude-5-6/)
 
