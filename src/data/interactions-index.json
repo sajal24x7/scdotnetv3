@@ -2617,6 +2617,78 @@
       "status": "approved"
     }
   ],
+  "photo/202612110917": [
+    {
+      "id": "instagram:like-count:Dg05njukTUG",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/Dg05njukTUG/",
+      "count": 11,
+      "status": "approved"
+    },
+    {
+      "id": "mastodon:like:117770248631635294:110644120981076059",
+      "type": "like",
+      "platform": "mastodon",
+      "author": {
+        "name": "karvajalkamato",
+        "url": "https://mastodon.social/@karvajalkamato",
+        "avatar": "https://storage.sajalchoudhary.net/avatars/d9acf6ac578103d5f6f979eeb6f4f661.jpg"
+      },
+      "url": "https://mastodon.social/@karvajalkamato",
+      "status": "approved"
+    },
+    {
+      "id": "mastodon:like:117770248631635294:117144674025159318",
+      "type": "like",
+      "platform": "mastodon",
+      "author": {
+        "name": "Andrea Brancatelli",
+        "url": "https://punk.kitchen/@skeyby",
+        "avatar": "https://files.mastodon.social/cache/accounts/avatars/117/144/674/025/159/318/original/811ac64b19fb63fb.jpg"
+      },
+      "url": "https://punk.kitchen/@skeyby",
+      "status": "approved"
+    },
+    {
+      "id": "threads:like-count:Dg05mETEZFH",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/Dg05mETEZFH",
+      "count": 7,
+      "status": "approved"
+    }
+  ],
+  "photo/202612132352": [
+    {
+      "id": "instagram:like-count:Dg60bPRjoSY",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/Dg60bPRjoSY/",
+      "count": 71,
+      "status": "approved"
+    },
+    {
+      "id": "threads:like-count:Dg60VhnDppH",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/Dg60VhnDppH",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
   "photo/a-rainbow-over-chemicum": [
     {
       "id": "instagram:like-count:DameQ6ODoIl",
