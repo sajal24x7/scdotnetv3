@@ -1690,6 +1690,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-23"
+		},
+		"advent": {
+			"word": "advent",
+			"pos": "other",
+			"gloss": " noun When uncapitalized, advent refers to the time when something begins or arrives, or the first appearance of something. When capitalized, Advent refers to the period beginning four Sundays before Christmas and observed by some Christians as a season of prayer and fasting.",
+			"pronunciation": "AD-vent",
+			"example": "The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-24"
 		}
 	}
 }
