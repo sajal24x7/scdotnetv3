@@ -2689,6 +2689,19 @@
       "status": "approved"
     }
   ],
+  "photo/202612242207": [
+    {
+      "id": "instagram:like-count:DhWCTWmm5Qj",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/DhWCTWmm5Qj/",
+      "count": 29,
+      "status": "approved"
+    }
+  ],
   "photo/a-rainbow-over-chemicum": [
     {
       "id": "instagram:like-count:DameQ6ODoIl",
