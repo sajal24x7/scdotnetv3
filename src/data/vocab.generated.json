@@ -1700,6 +1700,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-24"
+		},
+		"genial": {
+			"word": "genial",
+			"pos": "other",
+			"gloss": " adjective Someone or something described as genial is cheerful and pleasant.",
+			"pronunciation": "JEEN-yul",
+			"example": "Their genial disposition was infectious even on a bad day. // The new employees thoroughly enjoyed the genial vibe of the company holiday party.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-25"
 		}
 	}
 }
