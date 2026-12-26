@@ -1,13 +1,13 @@
 ---
-title: "If the Watch Did Not See It"
-slug: "if-the-watch-did-not-see-it"
+title: "Borrowed Festivals"
+slug: "borrowed-festivals"
 created: 2026-12-26T16:08:00+02:00
 updated: 2026-12-26T22:23:57+02:00
 category: nordletter
 tags: ["health", "fitness", "apple-watch", "gym", "festivals", "christmas"]
 description: A borrowed Christmas, a week without the gym, and a workout my watch never saw.
 edition: 137
-image: ""
+image: "https://storage.sajalchoudhary.net/images/2026/12/nl137-05.jpeg"
 ---
 Hello from my home in Helsinki! This is NordLetter #137, a weekly newsletter on living and walking in Finland.
 
