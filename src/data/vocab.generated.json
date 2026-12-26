@@ -1710,6 +1710,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-25"
+		},
+		"corollary": {
+			"word": "corollary",
+			"pos": "other",
+			"gloss": " noun Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
+			"pronunciation": "KOR-uh-lair-ee",
+			"example": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-26"
 		}
 	}
 }
