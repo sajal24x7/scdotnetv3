@@ -42,9 +42,9 @@ export interface Post {
     season?: number;
     // Game-specific
     developer?: string;
-    platform?: string;
     hoursPlayed?: number;
     // Shared shelf
+    platform?: string[];
     year?: number;
   };
   id: string;
@@ -132,8 +132,8 @@ export function transformPost(post: Post) {
             season: post.data.season,
             // Game-specific
             developer: post.data.developer,
-            platform: post.data.platform,
             // Shared
+            platform: post.data.platform,
             year: post.data.year,
             link: `/${post.data.category}/${post.id}/`
         },

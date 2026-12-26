@@ -55,7 +55,7 @@ const formatCreators = (arr: string[]) => {
 
 const genre = season.data.genre as string | undefined;
 const year = season.data.year as number | undefined;
-const platform = season.data.platform as string | undefined;
+const platform = (season.data.platform as string[] | undefined)?.join(' · ');
 const started = formatYMD(season.data.started);
 const finished = formatYMD(season.data.finished);
 const tvStatus = season.data.status as ShelfStatus | undefined;

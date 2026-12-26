@@ -142,7 +142,7 @@ const sectionLandingProps = createSectionLandingProps({
                     data-developer={post.data.developer ?? ''}
                     data-status={post.data.status ?? ''}
                     data-rating={post.data.rating ?? ''}
-                    data-platform={post.data.platform ?? ''}
+                    data-platform={(post.data.platform ?? []).join(',')}
                     data-sort-date={date.toISOString()}
                     data-sort-status={status ? SHELF_LIST_SORT_PRIORITY[status] : 99}
                     data-sort-title={(post.data.title ?? '').toLowerCase()}
@@ -201,7 +201,7 @@ const sectionLandingProps = createSectionLandingProps({
 
       allItems.forEach((item) => {
         const genre = item.getAttribute('data-genre') || '';
-        const platform = item.getAttribute('data-platform') || '';
+        const platforms = (item.getAttribute('data-platform') || '').split(',').filter(Boolean);
         const rating = item.getAttribute('data-rating') || '';
         const status = item.getAttribute('data-status') || '';
         const developer = item.getAttribute('data-developer') || '';
@@ -209,7 +209,7 @@ const sectionLandingProps = createSectionLandingProps({
 
         const isVisible =
           (!selectedGenre || genre === selectedGenre) &&
-          (!selectedPlatform || platform === selectedPlatform) &&
+          (!selectedPlatform || platforms.includes(selectedPlatform)) &&
           (!selectedRating || rating === selectedRating) &&
           (!selectedStatus || status === selectedStatus) &&
           (!selectedDeveloper || developer === selectedDeveloper) &&

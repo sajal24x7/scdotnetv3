@@ -133,7 +133,7 @@ for (const post of shelfPosts) {
             filterAttrs: {
                 'data-director': directors.join(','),
                 'data-genre': post.data.genre ?? '',
-                'data-platform': post.data.platform ?? '',
+                'data-platform': (post.data.platform ?? []).join(','),
                 'data-rating': post.data.rating ?? '',
                 'data-status': status,
             },
@@ -153,7 +153,7 @@ for (const post of shelfPosts) {
             filterAttrs: {
                 'data-developer': post.data.developer ?? '',
                 'data-genre': post.data.genre ?? '',
-                'data-platform': post.data.platform ?? '',
+                'data-platform': (post.data.platform ?? []).join(','),
                 'data-rating': post.data.rating ?? '',
                 'data-status': status,
             },
@@ -190,7 +190,7 @@ for (const show of groupTvShows(allPosts.filter((p) => p.data.category === 'tvsh
             filterAttrs: {
                 'data-creator': (data.creator ?? []).join(','),
                 'data-genre': data.genre ?? '',
-                'data-platform': data.platform ?? '',
+                'data-platform': (data.platform ?? []).join(','),
                 'data-rating': data.rating ?? '',
                 'data-status': status,
             },
