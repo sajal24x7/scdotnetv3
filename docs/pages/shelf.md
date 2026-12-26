@@ -44,7 +44,7 @@ cover: "the-pragmatic-programmer.webp"  # auto-filled by download script
 year: 1999                       # optional; publication year
 genre: "programming"             # optional
 format: "paperback"              # optional; paperback | ebook | audiobook
-platform: "Helmet"               # optional; where the book came from (Own, Helmet, Audible); shown as a chip
+platform: [helmet, borrow]       # optional list; where the book came from (own, helmet, audible) and how (borrow); shown as a chip
 tags: [programming, software]   # optional
 ---
 

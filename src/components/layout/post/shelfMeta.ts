@@ -27,6 +27,8 @@ interface ShelfConfig {
 
 const upper = (value: unknown) => (value ? String(value).toUpperCase() : '');
 
+const platformLabel = (platform?: string[]) => upper(platform?.join(' · '));
+
 const bookFormatLabels: Record<string, string> = {
     audio: 'AUDIOBOOK',
     audiobook: 'AUDIOBOOK',
@@ -67,7 +69,7 @@ const SHELF_CONFIG: Record<string, ShelfConfig> = {
         chips: (data) => [
             { kind: 'genre', label: 'Genre', value: upper(data.genre) },
             { kind: 'format', label: 'Format', value: bookFormatLabel(data.format) },
-            { kind: 'format', label: 'Platform', value: upper(data.platform) },
+            { kind: 'format', label: 'Platform', value: platformLabel(data.platform) },
             ratingChip(data),
             { kind: 'timeline', label: 'Read', value: readTimeline(data) }
         ]
@@ -90,7 +92,7 @@ const SHELF_CONFIG: Record<string, ShelfConfig> = {
         credits: (data) => (data.developer ? `by ${data.developer}` : null),
         chips: (data) => [
             { kind: 'genre', label: 'Genre', value: upper(data.genre) },
-            { kind: 'format', label: 'Platform', value: upper(data.platform) },
+            { kind: 'format', label: 'Platform', value: platformLabel(data.platform) },
             { kind: 'timeline', label: 'Year', value: data.year ?? '' },
             ratingChip(data)
         ]

@@ -81,7 +81,12 @@ const postsSchema = z.object({
     season: z.number().optional(),
     // Games-specific metadata
     developer: z.string().optional(),
-    platform: z.string().optional(),
+    // Where it was read/watched/played (all shelves). Books list several values
+    // (`helmet`, `borrow`); a single string is accepted and becomes a one-item list.
+    platform: z.union([
+      z.array(z.string()),
+      z.string().transform((value) => [value])
+    ]).optional(),
     hoursPlayed: z.number().int().optional(),
     // Shared cover image (books, films, TV, games)
     cover: z.string().optional(),

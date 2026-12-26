@@ -328,7 +328,7 @@ function renderTvshelf(post: Post): Promise<string> {
 
 function renderGameshelf(post: Post): Promise<string> {
   const coverMeta = post.data.cover ? getGameCoverImage(post.data.cover as any) : undefined;
-  const credits = [post.data.developer, post.data.platform].filter(Boolean).join(' · ');
+  const credits = [post.data.developer, ...(post.data.platform ?? [])].filter(Boolean).join(' · ');
   return renderShelf(post, coverMeta, 'gameshelf', credits);
 }
 
