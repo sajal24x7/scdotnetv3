@@ -1,13 +1,25 @@
 ---
-title: "Borrowed Festivals"
-slug: "borrowed-festivals"
-created: 2026-12-26T16:08:00+02:00
-updated: 2026-12-26T22:23:57+02:00
+title: Borrowed Festivals
+slug: borrowed-festivals
+created: 2026-12-26T14:08:00.000Z
+updated: 2026-12-26T20:23:57.000Z
 category: nordletter
-tags: ["health", "fitness", "apple-watch", "gym", "festivals", "christmas"]
-description: A borrowed Christmas, a week without the gym, and a workout my watch never saw.
+tags:
+  - health
+  - fitness
+  - apple-watch
+  - gym
+  - festivals
+  - christmas
+description: >-
+  A borrowed Christmas, a week without the gym, and a workout my watch never
+  saw.
 edition: 137
-image: "https://storage.sajalchoudhary.net/images/2026/12/nl137-05.jpeg"
+image: 'https://storage.sajalchoudhary.net/images/2026/12/nl137-05.jpeg'
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117854810223233905'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n5m3mtiq4w2q'
+  - 'https://www.threads.com/@sajal24x7/post/DhbWqMVGpNN'
 ---
 Hello from my home in Helsinki! This is NordLetter #137, a weekly newsletter on living and walking in Finland.
 
