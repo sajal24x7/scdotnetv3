@@ -1446,7 +1446,7 @@ import { parseShare } from '/write/share.js';
         creator,
         season: String(fmGet(lines, 'season')),
         started: dateOnly(fmGet(lines, 'started')),
-        platform: fmGet(lines, 'platform'),
+        platform: [].concat(fmGet(lines, 'platform')).join(', '),
       };
       shelfEditing = { item, original };
       $('shelfPanel').dataset.editing = '';
@@ -1518,7 +1518,12 @@ import { parseShare } from '/write/share.js';
       }
       fmSet(lines, 'rating', shelfRating);
       const platform = $('shelfPlatform').value.trim();
-      if (platform !== original.platform) fmSet(lines, 'platform', platform && yamlString(platform));
+      if (platform !== original.platform) {
+        // An existing list, or any book, stays a list; the rest keep a plain string.
+        const asList = item.category === 'bookshelf' || Array.isArray(fmGet(lines, 'platform'));
+        const names = platform.split(',').map((n) => n.trim()).filter(Boolean).map(yamlString);
+        fmSet(lines, 'platform', asList ? names : platform && yamlString(platform));
+      }
     }
 
     let nextBody = $('shelfNotes').value.trim();

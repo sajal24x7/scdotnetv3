@@ -14,7 +14,9 @@ author:
 started: 2026-12-14T20:08:00.000Z
 genre: non-fiction
 format: audiobook
-platform: ekirjasto/borrow
+platform:
+  - ekirjasto
+  - borrow
 status: started
 cover: the-agi-chronicles.webp
 ---
