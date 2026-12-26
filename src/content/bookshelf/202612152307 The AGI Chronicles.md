@@ -19,6 +19,7 @@ platform:
   - borrow
 status: started
 cover: the-agi-chronicles.webp
+year: 2026
 ---
 ## Review
 ## Notes
