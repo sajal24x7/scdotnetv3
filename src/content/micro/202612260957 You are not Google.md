@@ -1,11 +1,10 @@
 ---
-aliases:
-tags:
-  - ai
-  - google
-  - cost
-category: micro
+title: "You Are Not Google"
+slug: "you-are-not-google"
+created: 2026-12-26T09:57:00+02:00
 updated: 2026-12-26T09:58:37+02:00
+category: micro
+tags: ["ai", "google", "cost"]
 ---
 [You are not Google by Michael Thiesen](https://thiesen.dev/posts/you-are-not-google/)
 
