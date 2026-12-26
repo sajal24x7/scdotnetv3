@@ -11,6 +11,9 @@
  * - Reading comments needs instagram_business_manage_comments; the
  *   publish-only token may lack it, in which case the collector warns once
  *   and ships like counts only until a re-auth adds the scope.
+ * - Instagram can also answer 200 with an empty comment list even though the
+ *   post has comments (reported for Meta apps still in Development mode), so
+ *   `comments_count` is fetched too and a mismatch is logged.
  * - Likes are counts only (`like_count` on the media object) — Instagram
  *   never exposes who liked, so the total becomes a `like-count` entry
  *   rendered as a count chip.
@@ -84,7 +87,7 @@ export async function collectInstagramInteractions(refs, config, rateLimiter) {
   let likeCount = 0;
 
   for (const ref of refs) {
-    const media = await graphFetch(`${API}/${ref.mediaId}?fields=like_count`, config.accessToken, rateLimiter);
+    const media = await graphFetch(`${API}/${ref.mediaId}?fields=like_count,comments_count`, config.accessToken, rateLimiter);
     if (!media.ok) {
       if (isGoneError(media.status, media.data)) {
         goneShortcodes.push(ref.shortcode);
@@ -107,6 +110,15 @@ export async function collectInstagramInteractions(refs, config, rateLimiter) {
         '  ⚠️  Instagram comments unavailable — token lacks instagram_business_manage_comments; shipping like counts only.'
       );
       continue;
+    }
+    // Only an entirely empty list is suspicious: comments_count can also differ
+    // from the list length because of nested replies and hidden comments.
+    const commentsCount = media.data?.comments_count ?? 0;
+    if (commentsCount > 0 && comments.items.length === 0) {
+      console.warn(
+        `  ⚠️  Instagram reports ${commentsCount} comment(s) on ${ref.shortcode} but returned none. ` +
+          'Check that the Meta app is published (not in Development mode) and the token has instagram_business_manage_comments.'
+      );
     }
     for (const comment of comments.items) {
       if (!comment?.id || comment.hidden) continue;

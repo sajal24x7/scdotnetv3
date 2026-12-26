@@ -12,7 +12,7 @@ container → publish pattern, they are separate APIs with separate tokens:
 | | Threads | Instagram |
 |---|---|---|
 | API host | `graph.threads.net` | `graph.instagram.com` |
-| Scopes | `threads_basic`, `threads_content_publish` | `instagram_business_basic`, `instagram_business_content_publish` |
+| Scopes | `threads_basic`, `threads_content_publish` | `instagram_business_basic`, `instagram_business_content_publish`, `instagram_business_manage_comments` |
 | Account requirement | Any Threads profile | Instagram **professional** account (Business or Creator) |
 | Token lifetime | 60 days (refreshable) | 60 days (refreshable) |
 
@@ -30,13 +30,16 @@ Threads one you've already done.
    **"Instagram" → API setup with Instagram business login**. A Facebook
    Page is *not* required with this flow.
 3. In the product's **API setup** page, generate an access token for your
-   Instagram account with the `instagram_business_basic` and
-   `instagram_business_content_publish` scopes, and note the Instagram user
-   ID it shows.
+   Instagram account with the `instagram_business_basic`,
+   `instagram_business_content_publish`, and
+   `instagram_business_manage_comments` scopes, and note the Instagram user
+   ID it shows. The last scope is what lets comments flow back to the site.
 4. Add two repository secrets (Settings → Secrets and variables → Actions):
    - `INSTAGRAM_ACCESS_TOKEN` — the long-lived token from step 3
    - `INSTAGRAM_USER_ID` — the numeric Instagram user ID
-5. Done. The next `syndicate-content` run picks them up automatically. Until
+5. Publish the Meta app (switch it out of Development mode). See
+   [Comments not showing up](#comments-not-showing-up) for why.
+6. Done. The next `syndicate-content` run picks them up automatically. Until
    the secrets exist, Instagram posting fails with a clear "Missing Instagram
    configuration" warning and the other platforms are unaffected.
 
@@ -49,6 +52,24 @@ runs every Monday and refreshes the token via
 `INSTAGRAM_ACCESS_TOKEN` secret. It reuses the same `GH_PAT` secret the
 Threads refresh workflow already needs (see
 [threads-token-refresh.md](threads-token-refresh.md)).
+
+## Comments not showing up
+
+The nightly `refresh-interactions` workflow reads comments and like counts
+back from Instagram. If likes appear on the site but comments don't, check the
+"Collect interactions" step in the run log:
+
+- **"Instagram comments unavailable"**: the token lacks
+  `instagram_business_manage_comments`. Generate a new token with all three
+  scopes and update the `INSTAGRAM_ACCESS_TOKEN` secret.
+- **"Instagram reports N comment(s) … but returned none"**: Instagram sent an
+  empty list without an error. The likely cause is a Meta app still in
+  Development mode. Meta doesn't document this, but
+  [others have reported it](https://github.com/diwennee/openreply/issues/64)
+  and publishing the app fixed it. Check the token's scopes too.
+
+After fixing either one, run the workflow manually with `days_back` set to `0`
+to pick up comments on older posts.
 
 ## What Instagram requires of the content
 
