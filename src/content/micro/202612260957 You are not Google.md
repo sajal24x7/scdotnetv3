@@ -1,10 +1,17 @@
 ---
-title: "You Are Not Google"
-slug: "you-are-not-google"
-created: 2026-12-26T09:57:00+02:00
-updated: 2026-12-26T09:58:37+02:00
+title: You Are Not Google
+slug: you-are-not-google
+created: 2026-12-26T07:57:00.000Z
+updated: 2026-12-26T07:58:37.000Z
 category: micro
-tags: ["ai", "google", "cost"]
+tags:
+  - ai
+  - google
+  - cost
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117851992971075509'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n5ktlnqwxe2e'
+  - 'https://www.threads.com/@sajal24x7/post/DhaEqbdjYfe'
 ---
 [You are not Google by Michael Thiesen](https://thiesen.dev/posts/you-are-not-google/)
 
