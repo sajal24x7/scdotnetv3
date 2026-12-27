@@ -1720,6 +1720,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-26"
+		},
+		"enhance": {
+			"word": "enhance",
+			"pos": "other",
+			"gloss": " verb To enhance something is to increase or improve it.",
+			"pronunciation": "in-HANSS",
+			"example": "You can enhance the flavor of the dish by using fresh herbs. // The newspaper company had hoped that including more full-color illustrations and adding extra news features would enhance its product and reverse the decline in circulation.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-27"
 		}
 	}
 }
