@@ -2698,7 +2698,20 @@
         "name": "Instagram"
       },
       "url": "https://www.instagram.com/p/DhWCTWmm5Qj/",
-      "count": 59,
+      "count": 61,
+      "status": "approved"
+    }
+  ],
+  "photo/202612261335": [
+    {
+      "id": "instagram:like-count:Dha6MkKmFSG",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/Dha6MkKmFSG/",
+      "count": 1,
       "status": "approved"
     }
   ],

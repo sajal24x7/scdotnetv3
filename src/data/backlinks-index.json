@@ -652,6 +652,8 @@
       "bookshelf/202612251518 India After Gandhi.md",
       "bookshelf/202612252359 Incarnations.md",
       "bookshelf/202612260000 A new history of India.md",
+      "bookshelf/202612261008 Sea of Tranquility.md",
+      "bookshelf/202612261324 When you see my mother ask her to dance.md",
       "colophon/202407151553 Colophon.md",
       "colophon/202511261617 Astro years.md",
       "evergreen/202406301304 Zettelkasten.md",
@@ -1768,6 +1770,7 @@
       "micro/202612221113 Stripping down and opening up.md",
       "micro/202612221200 Frontier December Model Generations Complete.md",
       "micro/202612240000.md",
+      "micro/202612260957 You are not Google.md",
       "nordletter/202401272012 NL1 - Celebrating Sakraat in Finland.md",
       "nordletter/202402031835 NL2 - I miss walking.md",
       "nordletter/202402142200 NL3 - Year One.md",
@@ -1903,6 +1906,7 @@
       "nordletter/202612051247 Do the bare minimum.md",
       "nordletter/202612121606 More Stars Than the Sky Had.md",
       "nordletter/202612171857 An Unusual Walk.md",
+      "nordletter/202612261608 If the watch did not see it.md",
       "now/202508312122 Building scdotnetv3 on Astro.md",
       "now/202508312123 Yoga.md",
       "now/202508312124 Raise Savya.md",
@@ -1964,6 +1968,7 @@
       "photo/202612110917.md",
       "photo/202612132352.md",
       "photo/202612242207.md",
+      "photo/202612261335.md",
       "poem/201202121505 Here I stand.md",
       "poem/201202131628 Stranded Isle.md",
       "poem/201203181704 Scared I was.md",
@@ -8918,6 +8923,42 @@
       "snippet": "I was listening to The AGI Chronicles on my AirPods as I continued walking along the snowy path. It was here that a woman came out from around the trees and started speaking to me in Finnish. I heard valkoinen (white), koira (dog)."
     }
   ],
+  "nordletter/nl130-a-spot-of-sunshine": [
+    {
+      "slug": "/nordletter/borrowed-festivals/",
+      "title": "Borrowed Festivals",
+      "description": "A borrowed Christmas, a week without the gym, and a workout my watch never saw.",
+      "category": "nordletter",
+      "created": "2026-12-26T14:08:00.000Z",
+      "snippet": "There are two dips in my workout calendar this past year (other than the obvious, \"hey, I was sick days\") - one in November (around Diwali), and the other this week. I went to the gym today and found out to my surprise that I hadn't been to the gym in a week."
+    },
+    {
+      "slug": "/nordletter/nl131-post-diwali-blues/",
+      "title": "Post Diwali Blues",
+      "description": "A slow week after Diwali",
+      "category": "nordletter",
+      "created": "2026-11-14T12:16:00.000Z",
+      "snippet": "Prerna had asked me last year, and this year too, before Diwali week that I should take a holiday on Monday. We get burnt out after Diwali. The week before Diwali and the day of are marred with lots of chores - cleaning, decorating, cooking, going places."
+    }
+  ],
+  "nordletter/nl131-post-diwali-blues": [
+    {
+      "slug": "/nordletter/borrowed-festivals/",
+      "title": "Borrowed Festivals",
+      "description": "A borrowed Christmas, a week without the gym, and a workout my watch never saw.",
+      "category": "nordletter",
+      "created": "2026-12-26T14:08:00.000Z",
+      "snippet": "There are two dips in my workout calendar this past year (other than the obvious, \"hey, I was sick days\") - one in November (around Diwali), and the other this week. I went to the gym today and found out to my surprise that I hadn't been to the gym in a week."
+    },
+    {
+      "slug": "/nordletter/nl132-gta-week/",
+      "title": "GTA Week",
+      "description": "Playing GTA, thinking about routines and the smallest unit of work",
+      "category": "nordletter",
+      "created": "2026-11-21T11:13:00.000Z",
+      "snippet": "After a week spent recuperating, I spent most of last week getting back to my routine - studying for CKA, working out, writing haikus."
+    }
+  ],
   "nordletter/nl132-gta-week": [
     {
       "slug": "/nordletter/do-the-bare-minimum/",
@@ -9974,16 +10015,6 @@
       "snippet": "In Finland, in the winter months, you go out in search of the light - like the burning horse/goat as part of Easter celebrations."
     }
   ],
-  "nordletter/nl130-a-spot-of-sunshine": [
-    {
-      "slug": "/nordletter/nl131-post-diwali-blues/",
-      "title": "Post Diwali Blues",
-      "description": "A slow week after Diwali",
-      "category": "nordletter",
-      "created": "2026-11-14T12:16:00.000Z",
-      "snippet": "Prerna had asked me last year, and this year too, before Diwali week that I should take a holiday on Monday. We get burnt out after Diwali. The week before Diwali and the day of are marred with lots of chores - cleaning, decorating, cooking, going places."
-    }
-  ],
   "micro/the-power-of-sync": [
     {
       "slug": "/nordletter/nl131-post-diwali-blues/",
@@ -10020,16 +10051,6 @@
       "category": "nordletter",
       "created": "2026-11-21T11:13:00.000Z",
       "snippet": "Also, the game and the missions are designed in such a way that these things don't feel like a chore. Like I want to do the side missions. You know? Like getting rum for my neighbour. I did not feel the same way in Spiderman 2, for example. I do want to get a new car though. I don't like the one I have now. Though I assume that I will get a better one as the game progresses."
-    }
-  ],
-  "nordletter/nl131-post-diwali-blues": [
-    {
-      "slug": "/nordletter/nl132-gta-week/",
-      "title": "GTA Week",
-      "description": "Playing GTA, thinking about routines and the smallest unit of work",
-      "category": "nordletter",
-      "created": "2026-11-21T11:13:00.000Z",
-      "snippet": "After a week spent recuperating, I spent most of last week getting back to my routine - studying for CKA, working out, writing haikus."
     }
   ],
   "micro/two-sentence-journals": [
