@@ -1,14 +1,16 @@
 ---
-title: "When You See My Mother Ask Her to Dance"
-slug: "when-you-see-my-mother-ask-her-to-dance"
-created: 2026-12-26T13:24:00+02:00
-updated: 2026-12-28T15:15:05+02:00
+title: When You See My Mother Ask Her to Dance
+slug: when-you-see-my-mother-ask-her-to-dance
+created: 2026-12-26T11:24:00.000Z
+updated: 2026-12-28T13:15:05.000Z
 category: bookshelf
-tags: ["mother", "poems"]
+tags:
+  - mother
+  - poems
 author:
   - Joan Baez
-started: 2026-12-26T13:24:00
-finished: 2026-12-27T16:00:00
+started: 2026-12-26T13:24:00.000Z
+finished: 2026-12-27T16:00:00.000Z
 genre: poetry
 format: hardcover
 rating: nope
@@ -17,6 +19,7 @@ platform:
   - borrow
 status: finished
 cover: when-you-see-my-mother-ask-her-to-dance.webp
+year: 2024
 ---
 ## Review
 
