@@ -1730,6 +1730,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-27"
+		},
+		"umbra": {
+			"word": "umbra",
+			"pos": "other",
+			"gloss": " noun Umbra is used to refer to a conical shadow that excludes light from a given source or more specifically, the conical part of the shadow of a celestial body excluding all light from the primary source. Umbra can also refer to a shaded area.",
+			"pronunciation": "UM-bruh",
+			"example": "During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-28"
 		}
 	}
 }
