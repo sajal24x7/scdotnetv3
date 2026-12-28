@@ -20,6 +20,10 @@ platform:
 status: finished
 cover: when-you-see-my-mother-ask-her-to-dance.webp
 year: 2024
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117866273172808720'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n5r6jlnt5j2a'
+  - 'https://www.threads.com/@sajal24x7/post/DhgkRlmCeTm'
 ---
 ## Review
 
