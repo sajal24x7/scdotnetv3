@@ -1,14 +1,10 @@
 ---
-title: How Do Multi-turn Conversations Happen in Chatbots
-slug: how-do-multi-turn-conversations-happen-in-chatbots
-created: 2026-12-17T16:59:00.000Z
-updated: 2026-12-17T17:11:55.000Z
+title: "How Do Multi-turn Conversations Happen in Chatbots"
+slug: "how-do-multi-turn-conversations-happen-in-chatbots"
+created: 2026-12-17T18:59:00+02:00
+updated: 2026-12-17T19:13:45+02:00
 category: til
-tags:
-  - python
-  - ai
-  - claude
-  - api
+tags: ["python", "ai", "claude", "api"]
 description: Simulating multi-turn conversations in chatbots with simple python scripts
 syndicationUrls:
   - 'https://mastodon.social/@sajal24x7/117803358106300845'
@@ -17,7 +13,7 @@ syndicationUrls:
 ---
 We know that models don't have any memory. Any time we are talking to an LLM, the model gets our message, then model response, then our message, then model response and so on. Everything gets appended.
 
-I knew about it, in abstract, but today, while doing the lessons as part of my [CCAF](/now/claude-certified-architect) prep, I found this out. 
+I knew about it, in abstract, but today, while doing the lessons as part of my [CCAF](/now/claude-certified) prep, I found this out. 
 
 It goes like this:
 1. Two helper functions:
@@ -50,3 +46,5 @@ def chat(messages):
 	)
 	return message.content[0].text
 ```
+
+Of course, this simple architecture then works for other things - system prompts, context etc. 
