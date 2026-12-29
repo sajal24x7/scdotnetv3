@@ -1740,6 +1740,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-28"
+		},
+		"stoic": {
+			"word": "stoic",
+			"pos": "other",
+			"gloss": " adjective Stoic describes someone who shows very little emotion especially in response to a painful or distressing situation.",
+			"pronunciation": "STOH-ik",
+			"example": "He remained stoic even as his manager reprimanded him in front of his colleagues.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-29"
 		}
 	}
 }
