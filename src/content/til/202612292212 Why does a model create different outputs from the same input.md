@@ -1,11 +1,17 @@
 ---
-title: "Why Does a Model Create Different Outputs From the Same Input"
-slug: "why-does-a-model-create-different-outputs-from-the-same-input"
-created: 2026-12-29T22:12:00+02:00
-updated: 2026-12-29T22:15:42+02:00
+title: Why Does a Model Create Different Outputs From the Same Input
+slug: why-does-a-model-create-different-outputs-from-the-same-input
+created: 2026-12-29T20:12:00.000Z
+updated: 2026-12-29T20:15:42.000Z
 category: til
-tags: ["ai", "sampling"]
+tags:
+  - ai
+  - sampling
 description: Why a model creates different outputs from the same input
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117872207196616412'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n5tstzppc22v'
+  - 'https://www.threads.com/@sajal24x7/post/DhjQ-ZGGTbY'
 ---
 A model does not pick one fixed next token. It produces a probability distribution at each step and then samples from it. 
 

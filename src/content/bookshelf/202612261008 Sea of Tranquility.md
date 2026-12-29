@@ -20,6 +20,10 @@ platform:
 status: finished
 cover: sea-of-tranquility.webp
 year: 1999
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117872206158563855'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n5tstkpaet2j'
+  - 'https://www.threads.com/@sajal24x7/post/DhjQ8iZmeGF'
 ---
 ## Review
 
