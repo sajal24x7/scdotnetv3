@@ -1,14 +1,15 @@
 ---
-title: "Sea of Tranquility"
-slug: "sea-of-tranquility"
-created: 2026-12-26T10:08:00+02:00
-updated: 2026-12-29T22:40:40+02:00
+title: Sea of Tranquility
+slug: sea-of-tranquility
+created: 2026-12-26T08:08:00.000Z
+updated: 2026-12-29T20:40:40.000Z
 category: bookshelf
-tags: ["time-travel"]
+tags:
+  - time-travel
 author:
   - Emily St John Mandel
-started: 2026-12-26T10:13:00
-finished: 2026-12-29T17:23:00
+started: 2026-12-26T10:13:00.000Z
+finished: 2026-12-29T17:23:00.000Z
 genre: sci-fi
 format: audiobook
 rating: love
@@ -18,6 +19,7 @@ platform:
   - borrow
 status: finished
 cover: sea-of-tranquility.webp
+year: 1999
 ---
 ## Review
 
