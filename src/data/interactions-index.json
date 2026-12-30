@@ -192,6 +192,17 @@
       "url": "https://www.threads.com/@ayanami_hobbes/post/Df7-Z4uo-uf",
       "published": "2026-11-19T20:48:24.000Z",
       "status": "approved"
+    },
+    {
+      "id": "threads:like-count:Df78caBlN55",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/Df78caBlN55",
+      "count": 1,
+      "status": "approved"
     }
   ],
   "blog/vibe-coding-september-meetup": [
@@ -1206,19 +1217,6 @@
       "status": "approved"
     }
   ],
-  "micro/202611010213": [
-    {
-      "id": "threads:like-count:DfMCZCXgHve",
-      "type": "like-count",
-      "platform": "threads",
-      "author": {
-        "name": "Threads"
-      },
-      "url": "https://www.threads.com/@sajal24x7/post/DfMCZCXgHve",
-      "count": 1,
-      "status": "approved"
-    }
-  ],
   "micro/202611211516": [
     {
       "id": "threads:like-count:DgA86LSmcyT",
@@ -1228,6 +1226,19 @@
         "name": "Threads"
       },
       "url": "https://www.threads.com/@sajal24x7/post/DgA86LSmcyT",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
+  "micro/202612240000": [
+    {
+      "id": "threads:like-count:DhUBPmWkYvA",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhUBPmWkYvA",
       "count": 1,
       "status": "approved"
     }
@@ -2020,6 +2031,32 @@
       "status": "approved"
     }
   ],
+  "micro/you-are-not-google": [
+    {
+      "id": "threads:like-count:DhaEqbdjYfe",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhaEqbdjYfe",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
+  "nordletter/borrowed-festivals": [
+    {
+      "id": "threads:like-count:DhbWqMVGpNN",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhbWqMVGpNN",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
   "nordletter/nl107": [
     {
       "id": "mastodon:like:116665713078130320:110249442633796155",
@@ -2699,6 +2736,17 @@
       },
       "url": "https://www.instagram.com/p/DhWCTWmm5Qj/",
       "count": 63,
+      "status": "approved"
+    },
+    {
+      "id": "threads:like-count:DhWCOTVD-oi",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhWCOTVD-oi",
+      "count": 1,
       "status": "approved"
     }
   ],
