@@ -1750,6 +1750,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-29"
+		},
+		"babel": {
+			"word": "babel",
+			"pos": "other",
+			"gloss": " noun The word babel (sometimes capitalized Babel) refers to a confused mixture of sounds or voices.",
+			"pronunciation": "BAY-bul",
+			"example": "The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-30"
 		}
 	}
 }
