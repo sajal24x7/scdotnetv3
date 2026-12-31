@@ -1760,6 +1760,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-30"
+		},
+		"auspicious": {
+			"word": "auspicious",
+			"pos": "other",
+			"gloss": " adjective Something described as auspicious is full of promise, showing or suggesting that future success or good results are likely. Auspicious can also mean “attended by good fortune.”",
+			"pronunciation": "aw-SPISH-us",
+			"example": "The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature. // The high school gymnast had quite the auspicious year, taking gold or silver in nearly every competition.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-31"
 		}
 	}
 }
