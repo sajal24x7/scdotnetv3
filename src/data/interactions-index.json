@@ -2735,7 +2735,7 @@
         "name": "Instagram"
       },
       "url": "https://www.instagram.com/p/DhWCTWmm5Qj/",
-      "count": 63,
+      "count": 64,
       "status": "approved"
     },
     {
@@ -2759,7 +2759,32 @@
         "name": "Instagram"
       },
       "url": "https://www.instagram.com/p/Dha6MkKmFSG/",
-      "count": 3,
+      "count": 5,
+      "status": "approved"
+    }
+  ],
+  "photo/202612301249": [
+    {
+      "id": "instagram:like-count:DhlI2B3idZm",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/DhlI2B3idZm/",
+      "count": 7,
+      "status": "approved"
+    },
+    {
+      "id": "mastodon:like:117876321264636753:110644120981076059",
+      "type": "like",
+      "platform": "mastodon",
+      "author": {
+        "name": "karvajalkamato",
+        "url": "https://mastodon.social/@karvajalkamato",
+        "avatar": "https://storage.sajalchoudhary.net/avatars/d9acf6ac578103d5f6f979eeb6f4f661.jpg"
+      },
+      "url": "https://mastodon.social/@karvajalkamato",
       "status": "approved"
     }
   ],
