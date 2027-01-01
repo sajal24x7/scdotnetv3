@@ -1770,6 +1770,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-31"
+		},
+		"redux": {
+			"word": "redux",
+			"pos": "other",
+			"gloss": " adjective Redux is an adjective that means \"brought back,\" and it is usually used to describe an event or situation that closely resembles something from the past. Redux is always used postpositively, that is, after the word or phrase it describes.",
+			"pronunciation": "ree-DUKS",
+			"example": "Following a spell of unseasonably warm weather in late December, early January felt like winter redux as the region experienced a series of frigid, snowy days.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01",
+			"source": "merriam-webster",
+			"fetchedAt": "2027-01-01"
 		}
 	}
 }
