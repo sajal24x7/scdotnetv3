@@ -10,25 +10,24 @@
       "author": {
         "name": "Sophia",
         "url": "https://bsky.app/profile/neko.ac",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pqv77tyop2q4c6inbbm4rivo/bafkreidv6ubbmibjaxj5kvhe4vfikueh5yuyp62bazg53hweommsigfvzy"
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pqv77tyop2q4c6inbbm4rivo/bafkreih2ddyyk33b4fnj3nnt76coqujgnx72vqrwkcfzv47rzhraefcxce"
       },
       "url": "https://bsky.app/profile/neko.ac",
       "published": "2026-06-15T11:57:24.810Z",
       "status": "approved"
     }
   ],
-  "blog/dealing-with-the-world-cup": [
+  "blog/flow": [
     {
-      "id": "bluesky:like:3mod7xu5bkv2m:did:plc:323wbazd7xwijvqfmktvxndb",
+      "id": "mastodon:like:116753987489631617:110635833467728192",
       "type": "like",
-      "platform": "bluesky",
+      "platform": "mastodon",
       "author": {
-        "name": "Olivia",
-        "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:323wbazd7xwijvqfmktvxndb/bafkreihjx3jdhkhuvrvl74sujlffntchxyxgrokx42y66clblbgcjvjnmi"
+        "name": "James",
+        "url": "https://mastodon.social/@nonzerosumjames",
+        "avatar": "https://files.mastodon.social/accounts/avatars/110/635/833/467/728/192/original/14779db6d450807f.png"
       },
-      "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-      "published": "2026-06-15T14:58:41.063Z",
+      "url": "https://mastodon.social/@nonzerosumjames",
       "status": "approved"
     }
   ],
@@ -231,36 +230,6 @@
         "avatar": "https://storage.sajalchoudhary.net/avatars/5e0c9f27cbe4ab1dddc05717be534585.png"
       },
       "url": "https://mastodon.social/@Literbook",
-      "status": "approved"
-    }
-  ],
-  "blog/why-happiness-never-seems-to-last": [
-    {
-      "id": "bluesky:like:3modafoqh6w2v:did:plc:323wbazd7xwijvqfmktvxndb",
-      "type": "like",
-      "platform": "bluesky",
-      "author": {
-        "name": "Olivia",
-        "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:323wbazd7xwijvqfmktvxndb/bafkreihjx3jdhkhuvrvl74sujlffntchxyxgrokx42y66clblbgcjvjnmi"
-      },
-      "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-      "published": "2026-06-15T13:14:55.642Z",
-      "status": "approved"
-    }
-  ],
-  "blog/why-i-do-not-write-long-stuff-here": [
-    {
-      "id": "bluesky:like:3mod7xnmzh72m:did:plc:k4qbbugjmhhl5n4mi4ukqzgn",
-      "type": "like",
-      "platform": "bluesky",
-      "author": {
-        "name": "Just Josy",
-        "url": "https://bsky.app/profile/justjosy.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:k4qbbugjmhhl5n4mi4ukqzgn/bafkreihjx3jdhkhuvrvl74sujlffntchxyxgrokx42y66clblbgcjvjnmi"
-      },
-      "url": "https://bsky.app/profile/justjosy.bsky.social",
-      "published": "2026-06-15T13:57:40.721Z",
       "status": "approved"
     }
   ],
