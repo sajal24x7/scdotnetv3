@@ -7,7 +7,7 @@ category: nordletter
 tags: ["yearly-recaps", "reading", "writing", "helsinki", "fireworks"]
 description: Looking back at 2026, and one very loud New Year's Eve.
 edition: 138
-image: ""
+image: "https://storage.sajalchoudhary.net/images/2027/01/nl138-04.jpeg"
 ---
 Hello from my home in Helsinki and a very happy new year to you, dear reader! This is NordLetter #138, a weekly newsletter on living and walking in Finland.
 
