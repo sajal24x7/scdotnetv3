@@ -1,13 +1,22 @@
 ---
-title: "A Happy New Year"
-slug: "a-happy-new-year"
-created: 2027-01-02T14:10:00+02:00
-updated: 2027-01-02T16:07:36+02:00
+title: A Happy New Year
+slug: a-happy-new-year
+created: 2027-01-02T12:10:00.000Z
+updated: 2027-01-02T14:07:36.000Z
 category: nordletter
-tags: ["yearly-recaps", "reading", "writing", "helsinki", "fireworks"]
-description: Looking back at 2026, and one very loud New Year's Eve.
+tags:
+  - yearly-recaps
+  - reading
+  - writing
+  - helsinki
+  - fireworks
+description: 'Looking back at 2026, and one very loud New Year''s Eve.'
 edition: 138
-image: "https://storage.sajalchoudhary.net/images/2027/01/nl138-04.jpeg"
+image: 'https://storage.sajalchoudhary.net/images/2027/01/nl138-04.jpeg'
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117894016411346951'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n65irpsg622h'
+  - 'https://www.threads.com/@sajal24x7/post/DhtLtPVlL4L'
 ---
 Hello from my home in Helsinki and a very happy new year to you, dear reader! This is NordLetter #138, a weekly newsletter on living and walking in Finland.
 

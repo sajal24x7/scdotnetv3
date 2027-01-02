@@ -1,10 +1,16 @@
 ---
-title: "AI Generated Emails Are Pointless"
-slug: "ai-generated-emails-are-pointless"
-created: 2027-01-02T20:49:00+02:00
-updated: 2027-01-02T20:50:34+02:00
+title: AI Generated Emails Are Pointless
+slug: ai-generated-emails-are-pointless
+created: 2027-01-02T18:49:00.000Z
+updated: 2027-01-02T18:50:34.000Z
 category: micro
-tags: ["ai", "email"]
+tags:
+  - ai
+  - email
+syndicationUrls:
+  - 'https://mastodon.social/@sajal24x7/117894015610858335'
+  - 'https://bsky.app/profile/sajalchoudhary.net/post/3n65irdwfl22e'
+  - 'https://www.threads.com/@sajal24x7/post/DhtLrxSlIXp'
 ---
 [AI-Generated Emails Are a Waste of Everyone’s Time by ](https://daringfireball.net/linked/2027/01/02/ai-generated-emails)
 
