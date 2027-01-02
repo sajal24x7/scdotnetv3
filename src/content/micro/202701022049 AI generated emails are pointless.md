@@ -1,10 +1,10 @@
 ---
-aliases:
-tags:
-  - ai
-  - email
-category: micro
+title: "AI Generated Emails Are Pointless"
+slug: "ai-generated-emails-are-pointless"
+created: 2027-01-02T20:49:00+02:00
 updated: 2027-01-02T20:50:34+02:00
+category: micro
+tags: ["ai", "email"]
 ---
 [AI-Generated Emails Are a Waste of Everyone’s Time by ](https://daringfireball.net/linked/2027/01/02/ai-generated-emails)
 
