@@ -1750,6 +1750,36 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29",
 			"source": "merriam-webster",
 			"fetchedAt": "2026-12-29"
+		},
+		"babel": {
+			"word": "babel",
+			"pos": "other",
+			"gloss": " noun The word babel (sometimes capitalized Babel) refers to a confused mixture of sounds or voices.",
+			"pronunciation": "BAY-bul",
+			"example": "The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-30"
+		},
+		"auspicious": {
+			"word": "auspicious",
+			"pos": "other",
+			"gloss": " adjective Something described as auspicious is full of promise, showing or suggesting that future success or good results are likely. Auspicious can also mean “attended by good fortune.”",
+			"pronunciation": "aw-SPISH-us",
+			"example": "The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature. // The high school gymnast had quite the auspicious year, taking gold or silver in nearly every competition.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31",
+			"source": "merriam-webster",
+			"fetchedAt": "2026-12-31"
+		},
+		"redux": {
+			"word": "redux",
+			"pos": "other",
+			"gloss": " adjective Redux is an adjective that means \"brought back,\" and it is usually used to describe an event or situation that closely resembles something from the past. Redux is always used postpositively, that is, after the word or phrase it describes.",
+			"pronunciation": "ree-DUKS",
+			"example": "Following a spell of unseasonably warm weather in late December, early January felt like winter redux as the region experienced a series of frigid, snowy days.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01",
+			"source": "merriam-webster",
+			"fetchedAt": "2027-01-01"
 		}
 	}
 }

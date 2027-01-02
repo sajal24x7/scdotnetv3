@@ -10,25 +10,24 @@
       "author": {
         "name": "Sophia",
         "url": "https://bsky.app/profile/neko.ac",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pqv77tyop2q4c6inbbm4rivo/bafkreidv6ubbmibjaxj5kvhe4vfikueh5yuyp62bazg53hweommsigfvzy"
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pqv77tyop2q4c6inbbm4rivo/bafkreih2ddyyk33b4fnj3nnt76coqujgnx72vqrwkcfzv47rzhraefcxce"
       },
       "url": "https://bsky.app/profile/neko.ac",
       "published": "2026-06-15T11:57:24.810Z",
       "status": "approved"
     }
   ],
-  "blog/dealing-with-the-world-cup": [
+  "blog/flow": [
     {
-      "id": "bluesky:like:3mod7xu5bkv2m:did:plc:323wbazd7xwijvqfmktvxndb",
+      "id": "mastodon:like:116753987489631617:110635833467728192",
       "type": "like",
-      "platform": "bluesky",
+      "platform": "mastodon",
       "author": {
-        "name": "Olivia",
-        "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:323wbazd7xwijvqfmktvxndb/bafkreihjx3jdhkhuvrvl74sujlffntchxyxgrokx42y66clblbgcjvjnmi"
+        "name": "James",
+        "url": "https://mastodon.social/@nonzerosumjames",
+        "avatar": "https://files.mastodon.social/accounts/avatars/110/635/833/467/728/192/original/14779db6d450807f.png"
       },
-      "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-      "published": "2026-06-15T14:58:41.063Z",
+      "url": "https://mastodon.social/@nonzerosumjames",
       "status": "approved"
     }
   ],
@@ -192,6 +191,17 @@
       "url": "https://www.threads.com/@ayanami_hobbes/post/Df7-Z4uo-uf",
       "published": "2026-11-19T20:48:24.000Z",
       "status": "approved"
+    },
+    {
+      "id": "threads:like-count:Df78caBlN55",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/Df78caBlN55",
+      "count": 1,
+      "status": "approved"
     }
   ],
   "blog/vibe-coding-september-meetup": [
@@ -220,36 +230,6 @@
         "avatar": "https://storage.sajalchoudhary.net/avatars/5e0c9f27cbe4ab1dddc05717be534585.png"
       },
       "url": "https://mastodon.social/@Literbook",
-      "status": "approved"
-    }
-  ],
-  "blog/why-happiness-never-seems-to-last": [
-    {
-      "id": "bluesky:like:3modafoqh6w2v:did:plc:323wbazd7xwijvqfmktvxndb",
-      "type": "like",
-      "platform": "bluesky",
-      "author": {
-        "name": "Olivia",
-        "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:323wbazd7xwijvqfmktvxndb/bafkreihjx3jdhkhuvrvl74sujlffntchxyxgrokx42y66clblbgcjvjnmi"
-      },
-      "url": "https://bsky.app/profile/imoliviaaaaa.bsky.social",
-      "published": "2026-06-15T13:14:55.642Z",
-      "status": "approved"
-    }
-  ],
-  "blog/why-i-do-not-write-long-stuff-here": [
-    {
-      "id": "bluesky:like:3mod7xnmzh72m:did:plc:k4qbbugjmhhl5n4mi4ukqzgn",
-      "type": "like",
-      "platform": "bluesky",
-      "author": {
-        "name": "Just Josy",
-        "url": "https://bsky.app/profile/justjosy.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:k4qbbugjmhhl5n4mi4ukqzgn/bafkreihjx3jdhkhuvrvl74sujlffntchxyxgrokx42y66clblbgcjvjnmi"
-      },
-      "url": "https://bsky.app/profile/justjosy.bsky.social",
-      "published": "2026-06-15T13:57:40.721Z",
       "status": "approved"
     }
   ],
@@ -1206,19 +1186,6 @@
       "status": "approved"
     }
   ],
-  "micro/202611010213": [
-    {
-      "id": "threads:like-count:DfMCZCXgHve",
-      "type": "like-count",
-      "platform": "threads",
-      "author": {
-        "name": "Threads"
-      },
-      "url": "https://www.threads.com/@sajal24x7/post/DfMCZCXgHve",
-      "count": 1,
-      "status": "approved"
-    }
-  ],
   "micro/202611211516": [
     {
       "id": "threads:like-count:DgA86LSmcyT",
@@ -1228,6 +1195,19 @@
         "name": "Threads"
       },
       "url": "https://www.threads.com/@sajal24x7/post/DgA86LSmcyT",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
+  "micro/202612240000": [
+    {
+      "id": "threads:like-count:DhUBPmWkYvA",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhUBPmWkYvA",
       "count": 1,
       "status": "approved"
     }
@@ -2020,6 +2000,32 @@
       "status": "approved"
     }
   ],
+  "micro/you-are-not-google": [
+    {
+      "id": "threads:like-count:DhaEqbdjYfe",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhaEqbdjYfe",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
+  "nordletter/borrowed-festivals": [
+    {
+      "id": "threads:like-count:DhbWqMVGpNN",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhbWqMVGpNN",
+      "count": 1,
+      "status": "approved"
+    }
+  ],
   "nordletter/nl107": [
     {
       "id": "mastodon:like:116665713078130320:110249442633796155",
@@ -2515,7 +2521,7 @@
       "author": {
         "name": "cobalt",
         "url": "https://beige.party/@cobalt123",
-        "avatar": "https://files.mastodon.social/cache/accounts/avatars/113/371/204/894/683/573/original/e4d645a248453f78.jpeg"
+        "avatar": "https://files.mastodon.social/cache/accounts/avatars/113/371/204/894/683/573/original/6438b49889ff9a52.jpeg"
       },
       "url": "https://beige.party/@cobalt123",
       "status": "approved"
@@ -2698,7 +2704,18 @@
         "name": "Instagram"
       },
       "url": "https://www.instagram.com/p/DhWCTWmm5Qj/",
-      "count": 63,
+      "count": 65,
+      "status": "approved"
+    },
+    {
+      "id": "threads:like-count:DhWCOTVD-oi",
+      "type": "like-count",
+      "platform": "threads",
+      "author": {
+        "name": "Threads"
+      },
+      "url": "https://www.threads.com/@sajal24x7/post/DhWCOTVD-oi",
+      "count": 1,
       "status": "approved"
     }
   ],
@@ -2711,7 +2728,32 @@
         "name": "Instagram"
       },
       "url": "https://www.instagram.com/p/Dha6MkKmFSG/",
-      "count": 3,
+      "count": 5,
+      "status": "approved"
+    }
+  ],
+  "photo/202612301249": [
+    {
+      "id": "instagram:like-count:DhlI2B3idZm",
+      "type": "like-count",
+      "platform": "instagram",
+      "author": {
+        "name": "Instagram"
+      },
+      "url": "https://www.instagram.com/p/DhlI2B3idZm/",
+      "count": 8,
+      "status": "approved"
+    },
+    {
+      "id": "mastodon:like:117876321264636753:110644120981076059",
+      "type": "like",
+      "platform": "mastodon",
+      "author": {
+        "name": "karvajalkamato",
+        "url": "https://mastodon.social/@karvajalkamato",
+        "avatar": "https://storage.sajalchoudhary.net/avatars/d9acf6ac578103d5f6f979eeb6f4f661.jpg"
+      },
+      "url": "https://mastodon.social/@karvajalkamato",
       "status": "approved"
     }
   ],
