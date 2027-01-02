@@ -1780,6 +1780,16 @@
 			"href": "https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01",
 			"source": "merriam-webster",
 			"fetchedAt": "2027-01-01"
+		},
+		"polymath": {
+			"word": "polymath",
+			"pos": "other",
+			"gloss": " noun A polymath is a person of encyclopedic learning, or in other words someone who knows a lot about many different things.",
+			"pronunciation": "PAH-lee-math",
+			"example": "Having a polymath on our trivia team helps us keep our winning streak.",
+			"href": "https://www.merriam-webster.com/word-of-the-day/polymath-2027-01-02",
+			"source": "merriam-webster",
+			"fetchedAt": "2027-01-02"
 		}
 	}
 }
